@@ -14,32 +14,32 @@
       "candidates": 1
     },
     "hbc": {
-      "checkedAt": "2026-11-26T02:29:36+00:00",
-      "lastAttemptAt": "2026-11-26T02:29:36+00:00",
-      "status": "ok",
-      "candidates": 1
-    },
-    "atv": {
-      "checkedAt": "2026-11-26T02:29:40+00:00",
-      "lastAttemptAt": "2026-11-26T02:29:40+00:00",
+      "checkedAt": "2026-11-29T02:25:23+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:23+00:00",
       "status": "ok",
       "candidates": 0
     },
+    "atv": {
+      "checkedAt": "2026-11-29T02:25:25+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:25+00:00",
+      "status": "ok",
+      "candidates": 1
+    },
     "mbs": {
-      "checkedAt": "2026-11-27T02:30:58+00:00",
-      "lastAttemptAt": "2026-11-27T02:30:58+00:00",
+      "checkedAt": "2026-11-29T02:25:28+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:28+00:00",
       "status": "ok",
       "candidates": 1
     },
     "sakuranbo": {
-      "checkedAt": "2026-11-26T02:29:37+00:00",
-      "lastAttemptAt": "2026-11-26T02:29:37+00:00",
+      "checkedAt": "2026-11-29T02:25:21+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:21+00:00",
       "status": "ok",
       "candidates": 2
     },
     "fnn": {
-      "checkedAt": "2026-11-27T02:30:57+00:00",
-      "lastAttemptAt": "2026-11-27T02:30:57+00:00",
+      "checkedAt": "2026-11-29T02:25:24+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:24+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -151,16 +151,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-11-28T02:27:14+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:28+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-11-28T02:27:14+00:00",
+      "lastCheckedAt": "2026-11-29T02:25:28+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-11-29",
+      "retryAfter": "2026-11-30",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -200,11 +200,11 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-11-28T02:27:13+00:00",
-      "lastCheckedAt": "2026-11-28T02:27:14+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:28+00:00",
+      "lastCheckedAt": "2026-11-29T02:25:29+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-11-29"
+      "retryAfter": "2026-11-30"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -369,13 +369,13 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/11/23/2026112300000005.html",
       "title": "さくらんぼテレビ公式SNSアカウント",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-11-26T02:29:46+00:00",
+      "lastAttemptAt": "2026-11-29T02:25:36+00:00",
       "publishedAt": "2026-11-23",
       "fingerprint": "fb2633bedda9da694f480a9454fc253bc07d17392518429cd1cbe915da5790e8",
-      "lastCheckedAt": "2026-11-26T02:29:46+00:00",
+      "lastCheckedAt": "2026-11-29T02:25:36+00:00",
       "status": "current_context_missing",
       "foodIds": [],
-      "retryAfter": "2026-11-29"
+      "retryAfter": "2026-12-02"
     },
     "news-3b8c52427f40fe1b": {
       "id": "news-3b8c52427f40fe1b",
@@ -402,15 +402,53 @@
       "status": "attribution_missing",
       "foodIds": [],
       "retryAfter": "2026-12-01"
+    },
+    "news-002371262d256040": {
+      "id": "news-002371262d256040",
+      "url": "https://newsdig.tbs.co.jp/articles/atv/226117",
+      "title": "8 冬の味覚ハタハタの姿見えず 鰺ヶ沢町で漁師「おとといは3匹。きょうはゼロ」 青...",
+      "publisher": "青森テレビ",
+      "lastAttemptAt": "2026-11-29T02:25:29+00:00",
+      "lastCheckedAt": "2026-11-29T02:25:32+00:00",
+      "status": "unavailable",
+      "error": "publication_date_unconfirmed_or_old",
+      "retryAfter": "2026-11-30"
+    },
+    "news-9f044ee20cf3ccd2": {
+      "id": "news-9f044ee20cf3ccd2",
+      "url": "https://newsdig.tbs.co.jp/articles/mbs/3106898",
+      "title": "「歴史上例を見ない過剰繁殖」びわ湖に“厄介者”水面を埋め尽くす大量の水草 希少固有種にも打撃与え漁師悩ます...県が進める除去作業「先が見えん。僕が生きている間に終わるかな」",
+      "publisher": "MBSニュース",
+      "lastAttemptAt": "2026-11-29T02:25:32+00:00",
+      "publishedAt": "2026-11-25",
+      "fingerprint": "3dbae1c32f84f8164622309172766d75b615ed9b84d37c13d4ff3b4d384889c3",
+      "lastCheckedAt": "2026-11-29T02:25:35+00:00",
+      "status": "attribution_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-02"
+    },
+    "news-7cad9330eb5f39ca": {
+      "id": "news-7cad9330eb5f39ca",
+      "url": "https://www.sakuranbo.co.jp/news/2026/11/27/2026112700000010.html",
+      "title": "さくらんぼテレビ公式SNSアカウント",
+      "publisher": "さくらんぼテレビ",
+      "lastAttemptAt": "2026-11-29T02:25:35+00:00",
+      "publishedAt": "2026-11-27",
+      "fingerprint": "460ec100f44b7c3dcaaf33c51d1d54844c447ea5acba594da138706143bd9e77",
+      "lastCheckedAt": "2026-11-29T02:25:36+00:00",
+      "status": "current_context_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-02"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-11-28T02:27:21+00:00",
+    "checkedAt": "2026-11-29T02:25:36+00:00",
     "articleAttempts": 6,
-    "sourceItems": 1,
+    "sourceItems": 0,
     "errors": [
+      "htb: HTTPError",
       "sakuranbo: HTTPError",
-      "htb: HTTPError"
+      "atv: publication_date_unconfirmed_or_old"
     ]
   }
 }

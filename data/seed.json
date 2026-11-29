@@ -5,10 +5,10 @@
     "topicsStatus": "source_first",
     "catalogStatus": "seasonal_guide",
     "version": "0.12.0",
-    "lastCheckedAt": "2026-11-28T02:25:50+00:00",
+    "lastCheckedAt": "2026-11-29T02:24:11+00:00",
     "lastPricePublishedAt": null,
     "lastTopicPublishedAt": null,
-    "updatedAt": "2026-11-28T02:27:36+00:00",
+    "updatedAt": "2026-11-29T02:25:36+00:00",
     "sources": [
       {
         "name": "農林水産省 青果物卸売市場調査（旬別結果）",
@@ -56,7 +56,7 @@
         "purpose": "ふじの熟度調査と収穫情報"
       }
     ],
-    "lastTopicRetrievedAt": "2026-11-28T02:27:36+00:00",
+    "lastTopicRetrievedAt": "2026-11-29T02:25:36+00:00",
     "dataCutoffAt": "2026-10-30",
     "priceObservationPeriod": "2026年11月中旬",
     "priceSourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
@@ -72,52 +72,52 @@
       "retail": "ok",
       "history": "ok",
       "topics": "ok",
-      "gemini": "ok"
+      "gemini": "not_scheduled"
     },
-    "lastFishCheckedAt": "2026-11-28T02:25:55+00:00",
+    "lastFishCheckedAt": "2026-11-29T02:24:16+00:00",
     "topicCursor": 6,
     "topicCursorMonth": "2026-11",
-    "lastTopicAttemptAt": "2026-11-28T02:27:36+00:00",
-    "lastAutomaticCheckAt": "2026-11-28T02:27:36+00:00",
-    "lastFishSuccessAt": "2026-11-28T02:27:36+00:00",
+    "lastTopicAttemptAt": "2026-11-29T02:25:37+00:00",
+    "lastAutomaticCheckAt": "2026-11-29T02:25:37+00:00",
+    "lastFishSuccessAt": "2026-11-29T02:25:37+00:00",
     "lastGeminiSuccessAt": "2026-11-28T02:27:36+00:00",
-    "topicSourceCountLastRun": 54,
-    "topicAddedLastRun": 18,
-    "topicGeminiSucceededLastRun": 5,
-    "topicGeminiFailedLastRun": 1,
-    "lastVegetableFruitSuccessAt": "2026-11-28T02:27:36+00:00",
+    "topicSourceCountLastRun": 50,
+    "topicAddedLastRun": 2,
+    "topicGeminiSucceededLastRun": 0,
+    "topicGeminiFailedLastRun": 0,
+    "lastVegetableFruitSuccessAt": "2026-11-29T02:25:37+00:00",
     "produceReferenceRatioCount": 55,
     "fishReferenceRatioCount": 11,
     "aiRequestBudget": {
-      "date": "2026-11-28",
-      "attempted": 6,
+      "date": "2026-11-29",
+      "attempted": 0,
       "dailyLimit": 6
     },
     "topicSourceErrorsLastRun": [
-      "alic-regions article: URLError",
+      "htb: HTTPError",
       "sakuranbo: HTTPError",
-      "htb: HTTPError"
+      "atv: publication_date_unconfirmed_or_old"
     ],
-    "topicGeminiStateLastRun": "ok",
-    "lastTopicsSuccessAt": "2026-11-28T02:27:36+00:00",
+    "topicGeminiStateLastRun": "sources_only",
+    "lastTopicsSuccessAt": "2026-11-29T02:25:37+00:00",
     "lastStepResults": {
       "vegetableFruit": {
         "status": "ok",
-        "checkedAt": "2026-11-28T02:27:36+00:00",
+        "checkedAt": "2026-11-29T02:25:37+00:00",
         "activePriceCount": 57,
         "referenceRatioCount": 55,
         "chartPointCount": 684
       },
       "fish": {
         "status": "ok",
-        "checkedAt": "2026-11-28T02:27:36+00:00",
+        "checkedAt": "2026-11-29T02:25:37+00:00",
         "activePriceCount": 11,
         "referenceRatioCount": 11,
         "chartPointCount": 88
       },
       "retail": {
         "status": "partial",
-        "checkedAt": "2026-11-28T02:27:36+00:00",
+        "checkedAt": "2026-11-29T02:25:37+00:00",
         "recordCount": 3508,
         "foodCount": 47,
         "regionCount": 81,
@@ -125,16 +125,16 @@
       },
       "topics": {
         "status": "ok",
-        "checkedAt": "2026-11-28T02:27:36+00:00",
-        "sourceItemCount": 54,
-        "addedOrUpdatedCount": 18,
+        "checkedAt": "2026-11-29T02:25:37+00:00",
+        "sourceItemCount": 50,
+        "addedOrUpdatedCount": 2,
         "sourceFailureCount": 3,
-        "aiState": "ok",
-        "aiRequestsToday": 6
+        "aiState": "not_scheduled",
+        "aiRequestsToday": 0
       },
       "history": {
         "status": "ok",
-        "checkedAt": "2026-11-28T02:27:36+00:00",
+        "checkedAt": "2026-11-29T02:25:37+00:00",
         "attempted": 0,
         "succeeded": 0,
         "failed": 0,
@@ -184,84 +184,6 @@
       }
     },
     "updateHistory": [
-      {
-        "checkedAt": "2026-11-14T06:44:25+00:00",
-        "steps": {
-          "vegetableFruit": {
-            "status": "ok",
-            "checkedAt": "2026-11-14T06:44:25+00:00",
-            "activePriceCount": 58,
-            "referenceRatioCount": 56,
-            "chartPointCount": 696
-          },
-          "fish": {
-            "status": "ok",
-            "checkedAt": "2026-11-14T06:44:25+00:00",
-            "activePriceCount": 11,
-            "referenceRatioCount": 11,
-            "chartPointCount": 88
-          },
-          "topics": {
-            "status": "ok",
-            "checkedAt": "2026-11-14T06:44:25+00:00",
-            "sourceItemCount": 52,
-            "addedOrUpdatedCount": 2,
-            "sourceFailureCount": 0,
-            "aiState": "daily_limit",
-            "aiRequestsToday": 6
-          },
-          "history": {
-            "status": "ok",
-            "checkedAt": "2026-11-14T06:44:25+00:00",
-            "attempted": 0,
-            "succeeded": 0,
-            "failed": 0,
-            "cachedReports": {
-              "produce": 210,
-              "fish": 305
-            },
-            "dailyFallback": {
-              "attempted": 0,
-              "succeeded": 0,
-              "failed": 0,
-              "state": "validated",
-              "addedPeriods": 0,
-              "validation": [
-                {
-                  "stamp": [
-                    2023,
-                    10,
-                    1
-                  ],
-                  "foods": 53,
-                  "maxDifferenceYenKg": 0.6,
-                  "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2023/csv/23101h_syuyo.csv"
-                },
-                {
-                  "stamp": [
-                    2023,
-                    10,
-                    2
-                  ],
-                  "foods": 54,
-                  "maxDifferenceYenKg": 0.6,
-                  "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2023/csv/23102h_syuyo.csv"
-                },
-                {
-                  "stamp": [
-                    2023,
-                    10,
-                    3
-                  ],
-                  "foods": 54,
-                  "maxDifferenceYenKg": 0.6,
-                  "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2023/csv/23103h_syuyo.csv"
-                }
-              ]
-            }
-          }
-        }
-      },
       {
         "checkedAt": "2026-11-14T06:48:55+00:00",
         "steps": {
@@ -1879,9 +1801,95 @@
             }
           }
         }
+      },
+      {
+        "checkedAt": "2026-11-29T02:25:37+00:00",
+        "steps": {
+          "vegetableFruit": {
+            "status": "ok",
+            "checkedAt": "2026-11-29T02:25:37+00:00",
+            "activePriceCount": 57,
+            "referenceRatioCount": 55,
+            "chartPointCount": 684
+          },
+          "fish": {
+            "status": "ok",
+            "checkedAt": "2026-11-29T02:25:37+00:00",
+            "activePriceCount": 11,
+            "referenceRatioCount": 11,
+            "chartPointCount": 88
+          },
+          "retail": {
+            "status": "partial",
+            "checkedAt": "2026-11-29T02:25:37+00:00",
+            "recordCount": 3508,
+            "foodCount": 47,
+            "regionCount": 81,
+            "sourceFailureCount": 1
+          },
+          "topics": {
+            "status": "ok",
+            "checkedAt": "2026-11-29T02:25:37+00:00",
+            "sourceItemCount": 50,
+            "addedOrUpdatedCount": 2,
+            "sourceFailureCount": 3,
+            "aiState": "not_scheduled",
+            "aiRequestsToday": 0
+          },
+          "history": {
+            "status": "ok",
+            "checkedAt": "2026-11-29T02:25:37+00:00",
+            "attempted": 0,
+            "succeeded": 0,
+            "failed": 0,
+            "cachedReports": {
+              "produce": 212,
+              "fish": 307
+            },
+            "dailyFallback": {
+              "attempted": 0,
+              "succeeded": 0,
+              "failed": 0,
+              "state": "validated",
+              "addedPeriods": 0,
+              "validation": [
+                {
+                  "stamp": [
+                    2023,
+                    10,
+                    1
+                  ],
+                  "foods": 53,
+                  "maxDifferenceYenKg": 0.6,
+                  "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2023/csv/23101h_syuyo.csv"
+                },
+                {
+                  "stamp": [
+                    2023,
+                    10,
+                    2
+                  ],
+                  "foods": 54,
+                  "maxDifferenceYenKg": 0.6,
+                  "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2023/csv/23102h_syuyo.csv"
+                },
+                {
+                  "stamp": [
+                    2023,
+                    10,
+                    3
+                  ],
+                  "foods": 54,
+                  "maxDifferenceYenKg": 0.6,
+                  "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2023/csv/23103h_syuyo.csv"
+                }
+              ]
+            }
+          }
+        }
       }
     ],
-    "longHistoryUpdatedAt": "2026-11-28T02:26:08+00:00",
+    "longHistoryUpdatedAt": "2026-11-29T02:24:32+00:00",
     "historyBackfillLastRun": {
       "attempted": 0,
       "succeeded": 0,
@@ -7524,19 +7532,20 @@
       }
     ],
     "topicDiscoveryLastRun": {
-      "checkedAt": "2026-11-28T02:27:06+00:00",
+      "checkedAt": "2026-11-29T02:25:19+00:00",
       "registeredFoods": 144,
       "checkedIndexes": 17,
       "totalIndexes": 17,
       "articleAttempts": 8,
       "articleOutcomes": {
-        "source_text_found": 6,
-        "current_publication_date_unconfirmed": 1
+        "source_text_found": 3,
+        "structured_observation_missing": 1,
+        "food_specific_evidence_missing": 1,
+        "current_publication_date_unconfirmed": 2,
+        "dedicated_pdf_parser_needed": 1
       },
-      "sourceItems": 6,
-      "errors": [
-        "alic-regions article: URLError"
-      ]
+      "sourceItems": 3,
+      "errors": []
     },
     "foodResearchStatus": {
       "v-001": {
@@ -7548,8 +7557,8 @@
           "chiba-agriculture",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T01:13:12+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T01:13:12+00:00",
@@ -7558,8 +7567,8 @@
         "candidateCount": 10,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "chiba-agriculture",
           "gunma-agriculture"
@@ -7575,8 +7584,8 @@
           "ja-kumamoto-news",
           "alic-regions"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-27T02:30:49+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-27T02:30:49+00:00",
@@ -7585,8 +7594,8 @@
         "candidateCount": 8,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions"
         ],
         "pendingAiSourceCount": 0,
@@ -7601,8 +7610,8 @@
           "alic-regions",
           "chiba-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-26T02:29:06+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-26T02:29:06+00:00",
@@ -7611,8 +7620,8 @@
         "candidateCount": 9,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "chiba-agriculture"
         ],
@@ -7628,8 +7637,8 @@
           "alic-regions",
           "chiba-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-15T14:45:46+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-15T14:45:46+00:00",
@@ -7638,8 +7647,8 @@
         "candidateCount": 6,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "chiba-agriculture"
         ],
@@ -7655,8 +7664,8 @@
           "alic-regions",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-21T02:22:14+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-21T02:22:14+00:00",
@@ -7665,8 +7674,8 @@
         "candidateCount": 7,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "gunma-agriculture"
         ],
@@ -7680,8 +7689,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -7690,8 +7699,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -7704,8 +7713,8 @@
           "ja-kumamoto-news",
           "alic-regions"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-15T13:53:02+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-15T13:53:02+00:00",
@@ -7714,8 +7723,8 @@
         "candidateCount": 7,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions"
         ],
         "pendingAiSourceCount": 0,
@@ -7728,8 +7737,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -7738,8 +7747,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -7754,18 +7763,18 @@
           "chiba-agriculture",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-28T02:26:39+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-28T02:26:39+00:00",
         "indexStatus": "ok",
-        "coverage": "evidence_found",
+        "coverage": "source_pending",
         "candidateCount": 10,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "chiba-agriculture",
           "gunma-agriculture"
@@ -7783,8 +7792,8 @@
           "fukushima-agriculture",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-21T02:22:21+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-21T02:22:21+00:00",
@@ -7793,8 +7802,8 @@
         "candidateCount": 17,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "fukushima-agriculture",
           "gunma-agriculture"
@@ -7809,8 +7818,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T01:13:20+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T01:13:20+00:00",
@@ -7819,8 +7828,8 @@
         "candidateCount": 10,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 7,
         "hasCollectedYearSpecificSource": true,
@@ -7835,8 +7844,8 @@
           "fukushima-agriculture",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-26T02:29:11+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-26T02:29:11+00:00",
@@ -7845,8 +7854,8 @@
         "candidateCount": 15,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "fukushima-agriculture",
           "gunma-agriculture"
@@ -7863,8 +7872,8 @@
           "alic-regions",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-20T02:27:04+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-20T02:27:04+00:00",
@@ -7873,8 +7882,8 @@
         "candidateCount": 11,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "gunma-agriculture"
         ],
@@ -7889,8 +7898,8 @@
           "ja-kumamoto-news",
           "alic-regions"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T01:16:19+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T01:16:19+00:00",
@@ -7899,8 +7908,8 @@
         "candidateCount": 7,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions"
         ],
         "pendingAiSourceCount": 0,
@@ -7913,8 +7922,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -7923,8 +7932,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -7936,8 +7945,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -7946,8 +7955,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -7959,8 +7968,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-27T02:30:51+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-27T02:30:51+00:00",
@@ -7969,8 +7978,8 @@
         "candidateCount": 2,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 1,
         "hasCollectedYearSpecificSource": false,
@@ -7982,8 +7991,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -7992,8 +8001,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8005,8 +8014,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8015,8 +8024,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -8029,8 +8038,8 @@
           "ja-kumamoto-news",
           "chiba-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-15T02:19:25+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-15T02:19:25+00:00",
@@ -8039,8 +8048,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "chiba-agriculture"
         ],
         "pendingAiSourceCount": 1,
@@ -8054,8 +8063,8 @@
           "ja-kumamoto-news",
           "alic-regions"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T01:04:53+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T01:04:53+00:00",
@@ -8064,8 +8073,8 @@
         "candidateCount": 6,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions"
         ],
         "pendingAiSourceCount": 1,
@@ -8080,18 +8089,18 @@
           "alic-regions",
           "ehime-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": null,
-        "lastArticleResult": null,
-        "lastEvidenceFoundAt": null,
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:13+00:00",
+        "lastArticleResult": "source_text_found",
+        "lastEvidenceFoundAt": "2026-11-29T02:25:13+00:00",
         "indexStatus": "ok",
-        "coverage": "source_pending",
+        "coverage": "evidence_found",
         "candidateCount": 3,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "ehime-agriculture"
         ],
@@ -8105,8 +8114,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8115,8 +8124,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8128,8 +8137,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T01:13:09+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T01:13:09+00:00",
@@ -8138,8 +8147,8 @@
         "candidateCount": 3,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 2,
         "hasCollectedYearSpecificSource": true,
@@ -8151,8 +8160,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-15T12:50:55+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-15T12:50:55+00:00",
@@ -8161,8 +8170,8 @@
         "candidateCount": 1,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 1,
         "hasCollectedYearSpecificSource": true,
@@ -8174,8 +8183,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8184,8 +8193,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8199,8 +8208,8 @@
           "alic-regions",
           "ehime-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-15T13:28:25+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-15T13:28:25+00:00",
@@ -8209,8 +8218,8 @@
         "candidateCount": 7,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "ehime-agriculture"
         ],
@@ -8227,8 +8236,8 @@
           "chiba-agriculture",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-22T02:23:26+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-22T02:23:26+00:00",
@@ -8237,8 +8246,8 @@
         "candidateCount": 10,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "alic-regions",
           "chiba-agriculture",
           "gunma-agriculture"
@@ -8253,8 +8262,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8263,8 +8272,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8276,8 +8285,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-21T02:22:16+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-21T02:22:16+00:00",
@@ -8286,8 +8295,8 @@
         "candidateCount": 1,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -8299,8 +8308,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8309,8 +8318,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8322,8 +8331,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-24T02:28:48+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-24T02:28:48+00:00",
@@ -8332,8 +8341,8 @@
         "candidateCount": 3,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 2,
         "hasCollectedYearSpecificSource": true,
@@ -8345,8 +8354,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-17T02:27:47+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-17T02:27:47+00:00",
@@ -8355,8 +8364,8 @@
         "candidateCount": 4,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 3,
         "hasCollectedYearSpecificSource": true,
@@ -8368,8 +8377,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8378,8 +8387,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8391,8 +8400,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8401,8 +8410,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8414,8 +8423,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-17T02:27:51+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-17T02:27:51+00:00",
@@ -8424,8 +8433,8 @@
         "candidateCount": 1,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -8438,8 +8447,8 @@
           "ja-kumamoto-news",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8448,8 +8457,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "gunma-agriculture"
         ],
         "pendingAiSourceCount": 0,
@@ -8462,8 +8471,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8472,8 +8481,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8485,8 +8494,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8495,8 +8504,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8508,8 +8517,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8518,8 +8527,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8531,8 +8540,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8541,8 +8550,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8554,8 +8563,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8564,8 +8573,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8577,8 +8586,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8587,8 +8596,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8600,8 +8609,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8610,8 +8619,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8623,8 +8632,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8633,8 +8642,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8646,8 +8655,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8656,8 +8665,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -8669,8 +8678,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8679,8 +8688,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8692,8 +8701,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8702,8 +8711,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8715,18 +8724,18 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-28T02:26:40+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-28T02:26:40+00:00",
         "indexStatus": "ok",
-        "coverage": "evidence_found",
+        "coverage": "source_pending",
         "candidateCount": 4,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 2,
         "hasCollectedYearSpecificSource": true,
@@ -8738,8 +8747,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8748,8 +8757,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8761,8 +8770,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8771,8 +8780,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8784,8 +8793,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8794,8 +8803,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8807,8 +8816,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8817,8 +8826,8 @@
         "candidateCount": 0,
         "checkedSourceIds": [
           "kochi-agriculture",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8834,8 +8843,8 @@
           "fukushima-agriculture",
           "ibaraki-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8845,8 +8854,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "nagano-fruit",
           "fukushima-agriculture",
           "ibaraki-fruit"
@@ -8864,19 +8873,19 @@
           "wakayama-citrus",
           "ehime-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-27T02:30:55+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:18+00:00",
         "lastArticleResult": "source_text_found",
-        "lastEvidenceFoundAt": "2026-11-27T02:30:55+00:00",
+        "lastEvidenceFoundAt": "2026-11-29T02:25:18+00:00",
         "indexStatus": "ok",
-        "coverage": "source_pending",
+        "coverage": "evidence_found",
         "candidateCount": 8,
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "wakayama-citrus",
           "ehime-agriculture"
         ],
@@ -8892,8 +8901,8 @@
           "ja-kumamoto-news",
           "ehime-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8903,8 +8912,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "ehime-agriculture"
         ],
         "pendingAiSourceCount": 0,
@@ -8919,8 +8928,8 @@
           "ja-kumamoto-news",
           "ehime-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8930,8 +8939,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "ehime-agriculture"
         ],
         "pendingAiSourceCount": 0,
@@ -8945,8 +8954,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -8956,8 +8965,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -8970,8 +8979,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-24T02:28:52+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-24T02:28:52+00:00",
@@ -8981,8 +8990,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -8995,8 +9004,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-26T02:29:09+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-26T02:29:09+00:00",
@@ -9006,8 +9015,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -9020,8 +9029,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9031,8 +9040,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9045,8 +9054,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9056,8 +9065,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9070,8 +9079,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-19T02:25:11+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-19T02:25:11+00:00",
@@ -9081,8 +9090,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 1,
         "hasCollectedYearSpecificSource": true,
@@ -9099,10 +9108,10 @@
           "fukushima-agriculture",
           "ibaraki-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-27T02:30:52+00:00",
-        "lastArticleResult": "source_text_found",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:14+00:00",
+        "lastArticleResult": "structured_observation_missing",
         "lastEvidenceFoundAt": "2026-11-27T02:30:52+00:00",
         "indexStatus": "ok",
         "coverage": "source_pending",
@@ -9110,8 +9119,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "nagano-fruit",
           "yamanashi-fruit",
           "fukushima-agriculture",
@@ -9130,10 +9139,10 @@
           "nagano-fruit",
           "yamanashi-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-27T02:30:52+00:00",
-        "lastArticleResult": "source_text_found",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:18+00:00",
+        "lastArticleResult": "dedicated_pdf_parser_needed",
         "lastEvidenceFoundAt": "2026-11-27T02:30:52+00:00",
         "indexStatus": "ok",
         "coverage": "source_pending",
@@ -9141,8 +9150,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "nagano-fruit",
           "yamanashi-fruit"
         ],
@@ -9159,10 +9168,10 @@
           "nagano-fruit",
           "yamanashi-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-27T02:30:52+00:00",
-        "lastArticleResult": "source_text_found",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:18+00:00",
+        "lastArticleResult": "dedicated_pdf_parser_needed",
         "lastEvidenceFoundAt": "2026-11-27T02:30:52+00:00",
         "indexStatus": "ok",
         "coverage": "source_pending",
@@ -9170,8 +9179,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "nagano-fruit",
           "yamanashi-fruit"
         ],
@@ -9189,8 +9198,8 @@
           "ibaraki-fruit",
           "chiba-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-23T02:28:10+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-23T02:28:10+00:00",
@@ -9200,11 +9209,11 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "fukushima-agriculture",
-          "chiba-agriculture",
-          "ibaraki-fruit"
+          "ibaraki-fruit",
+          "chiba-agriculture"
         ],
         "pendingAiSourceCount": 3,
         "hasCollectedYearSpecificSource": true,
@@ -9217,8 +9226,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9228,8 +9237,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -9244,19 +9253,19 @@
           "ehime-agriculture",
           "ibaraki-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-28T02:26:44+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-28T02:26:44+00:00",
         "indexStatus": "ok",
-        "coverage": "evidence_found",
+        "coverage": "source_pending",
         "candidateCount": 8,
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "ehime-agriculture",
           "ibaraki-fruit"
         ],
@@ -9271,19 +9280,19 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-18T01:13:16+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:15+00:00",
         "lastArticleResult": "source_text_found",
-        "lastEvidenceFoundAt": "2026-11-18T01:13:16+00:00",
+        "lastEvidenceFoundAt": "2026-11-29T02:25:15+00:00",
         "indexStatus": "ok",
-        "coverage": "source_pending",
+        "coverage": "evidence_found",
         "candidateCount": 1,
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 1,
         "hasCollectedYearSpecificSource": false,
@@ -9297,8 +9306,8 @@
           "ja-kumamoto-news",
           "ehime-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9308,8 +9317,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "ehime-agriculture"
         ],
         "pendingAiSourceCount": 0,
@@ -9324,8 +9333,8 @@
           "ja-kumamoto-news",
           "gunma-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-15T13:52:40+00:00",
         "lastArticleResult": "food_specific_evidence_missing",
         "lastEvidenceFoundAt": "2026-11-15T13:52:38+00:00",
@@ -9335,8 +9344,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "gunma-agriculture"
         ],
         "pendingAiSourceCount": 2,
@@ -9354,9 +9363,9 @@
           "fukushima-agriculture",
           "ibaraki-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-22T02:23:27+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:14+00:00",
         "lastArticleResult": "structured_observation_missing",
         "lastEvidenceFoundAt": null,
         "indexStatus": "ok",
@@ -9365,8 +9374,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "nagano-fruit",
           "yamanashi-fruit",
           "fukushima-agriculture",
@@ -9385,9 +9394,9 @@
           "yamanashi-fruit",
           "fukushima-agriculture"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-22T02:23:27+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:14+00:00",
         "lastArticleResult": "structured_observation_missing",
         "lastEvidenceFoundAt": "2026-11-18T01:13:19+00:00",
         "indexStatus": "ok",
@@ -9396,8 +9405,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "yamanashi-fruit",
           "fukushima-agriculture"
         ],
@@ -9413,9 +9422,9 @@
           "ja-kumamoto-news",
           "yamanashi-fruit"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-22T02:23:27+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:14+00:00",
         "lastArticleResult": "structured_observation_missing",
         "lastEvidenceFoundAt": null,
         "indexStatus": "ok",
@@ -9424,8 +9433,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
           "ja-kumamoto",
+          "ja-kumamoto-news",
           "yamanashi-fruit"
         ],
         "pendingAiSourceCount": 0,
@@ -9439,8 +9448,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9450,8 +9459,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9464,8 +9473,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-27T02:30:50+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-27T02:30:50+00:00",
@@ -9475,8 +9484,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 1,
         "hasCollectedYearSpecificSource": false,
@@ -9489,8 +9498,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9500,8 +9509,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9514,8 +9523,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-21T02:22:17+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-21T02:22:17+00:00",
@@ -9525,8 +9534,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 4,
         "hasCollectedYearSpecificSource": true,
@@ -9539,8 +9548,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T02:25:57+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T02:25:57+00:00",
@@ -9550,8 +9559,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 5,
         "hasCollectedYearSpecificSource": true,
@@ -9564,8 +9573,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9575,8 +9584,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9589,8 +9598,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9600,8 +9609,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9614,8 +9623,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-18T01:15:52+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-18T01:15:52+00:00",
@@ -9625,8 +9634,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 1,
         "hasCollectedYearSpecificSource": false,
@@ -9639,8 +9648,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9650,8 +9659,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9664,8 +9673,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9675,8 +9684,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9689,8 +9698,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-23T02:28:10+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-23T02:28:10+00:00",
@@ -9700,8 +9709,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": true,
@@ -9714,8 +9723,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9725,8 +9734,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9739,8 +9748,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9750,8 +9759,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9764,8 +9773,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9775,8 +9784,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9789,8 +9798,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9800,8 +9809,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9814,8 +9823,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9825,8 +9834,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9839,8 +9848,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9850,8 +9859,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9864,8 +9873,8 @@
           "ja-kumamoto",
           "ja-kumamoto-news"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9875,8 +9884,8 @@
         "checkedSourceIds": [
           "kochi-agriculture",
           "kochi-fruit",
-          "ja-kumamoto-news",
-          "ja-kumamoto"
+          "ja-kumamoto",
+          "ja-kumamoto-news"
         ],
         "pendingAiSourceCount": 0,
         "hasCollectedYearSpecificSource": false,
@@ -9889,13 +9898,13 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-28T02:26:45+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-28T02:26:45+00:00",
         "indexStatus": "ok",
-        "coverage": "evidence_found",
+        "coverage": "source_pending",
         "candidateCount": 9,
         "checkedSourceIds": [
           "hokkaido-fisheries",
@@ -9914,8 +9923,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-23T02:28:09+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-23T02:28:09+00:00",
@@ -9939,8 +9948,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -9964,8 +9973,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-22T02:23:33+00:00",
         "lastArticleResult": "dedicated_forecast_parser_needed",
         "lastEvidenceFoundAt": null,
@@ -9989,8 +9998,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10014,8 +10023,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-24T02:28:51+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-24T02:28:51+00:00",
@@ -10039,8 +10048,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-24T02:28:50+00:00",
         "lastArticleResult": "current_publication_date_unconfirmed",
         "lastEvidenceFoundAt": null,
@@ -10064,13 +10073,13 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-28T02:26:43+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-28T02:26:43+00:00",
         "indexStatus": "ok",
-        "coverage": "evidence_found",
+        "coverage": "source_pending",
         "candidateCount": 1,
         "checkedSourceIds": [
           "hokkaido-fisheries",
@@ -10089,8 +10098,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10114,8 +10123,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10139,8 +10148,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10164,8 +10173,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10189,8 +10198,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10214,8 +10223,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10239,8 +10248,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10264,8 +10273,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10289,8 +10298,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10314,8 +10323,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10339,8 +10348,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10364,8 +10373,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10389,8 +10398,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10414,8 +10423,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10439,8 +10448,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10464,8 +10473,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10489,9 +10498,9 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-22T02:23:30+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:16+00:00",
         "lastArticleResult": "food_specific_evidence_missing",
         "lastEvidenceFoundAt": null,
         "indexStatus": "ok",
@@ -10514,8 +10523,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10539,8 +10548,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10564,8 +10573,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10589,9 +10598,9 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
-        "lastArticleCheckedAt": "2026-11-22T02:23:30+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
+        "lastArticleCheckedAt": "2026-11-29T02:25:17+00:00",
         "lastArticleResult": "current_publication_date_unconfirmed",
         "lastEvidenceFoundAt": null,
         "indexStatus": "ok",
@@ -10614,8 +10623,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10639,8 +10648,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10664,8 +10673,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10689,8 +10698,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10714,8 +10723,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10739,8 +10748,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10764,8 +10773,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10789,8 +10798,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-23T02:28:05+00:00",
         "lastArticleResult": "current_publication_date_unconfirmed",
         "lastEvidenceFoundAt": null,
@@ -10814,8 +10823,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10839,8 +10848,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": "2026-11-27T02:30:54+00:00",
         "lastArticleResult": "source_text_found",
         "lastEvidenceFoundAt": "2026-11-27T02:30:54+00:00",
@@ -10864,8 +10873,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10889,8 +10898,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10914,8 +10923,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10939,8 +10948,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10964,8 +10973,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -10989,8 +10998,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11014,8 +11023,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11039,8 +11048,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11064,8 +11073,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11089,8 +11098,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11114,8 +11123,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11139,8 +11148,8 @@
           "fra-resources",
           "jafic-forecasts"
         ],
-        "lastAttemptAt": "2026-11-28T02:26:38+00:00",
-        "lastIndexCheckedAt": "2026-11-28T02:26:38+00:00",
+        "lastAttemptAt": "2026-11-29T02:25:12+00:00",
+        "lastIndexCheckedAt": "2026-11-29T02:25:12+00:00",
         "lastArticleCheckedAt": null,
         "lastArticleResult": null,
         "lastEvidenceFoundAt": null,
@@ -11160,7 +11169,7 @@
     },
     "retailLastRun": {
       "version": 1,
-      "lastAttemptAt": "2026-11-28T02:26:05+00:00",
+      "lastAttemptAt": "2026-11-29T02:24:28+00:00",
       "lastSuccessAt": "2026-11-19T02:24:23+00:00",
       "status": "partial",
       "errors": [
@@ -11173,7 +11182,7 @@
     "foodSourcePlan": {
       "v-001": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "千葉",
@@ -11197,7 +11206,7 @@
       },
       "v-002": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "茨城",
@@ -11213,7 +11222,7 @@
       },
       "v-003": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "千葉",
@@ -11233,7 +11242,7 @@
       },
       "v-004": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "千葉",
@@ -11272,7 +11281,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "群馬",
@@ -11307,7 +11316,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-007": {
         "basis": "2025年産・ブロッコリーの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11330,7 +11339,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "埼玉",
@@ -11373,11 +11382,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-009": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "茨城",
@@ -11408,7 +11417,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040442808&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "熊本",
@@ -11432,7 +11441,7 @@
       },
       "v-011": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-012": {
         "basis": "2025年産・きゅうりの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11455,7 +11464,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040442808&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "宮崎",
@@ -11498,7 +11507,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040442808&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "高知",
@@ -11537,7 +11546,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040442808&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "茨城",
@@ -11557,7 +11566,7 @@
       },
       "v-015": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-016": {
         "basis": "2025年産・スイートコーンの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11580,15 +11589,15 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-017": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-018": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-019": {
         "basis": "2025年産・かぼちゃの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11611,15 +11620,15 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-020": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-021": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "北海道",
@@ -11631,7 +11640,7 @@
       },
       "v-022": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "埼玉",
@@ -11666,7 +11675,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-024": {
         "basis": "2025年産・れんこんの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11689,7 +11698,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-025": {
         "basis": "2025年産・ごぼうの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11712,7 +11721,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-026": {
         "basis": "2025年産・かぶの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11735,7 +11744,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-027": {
         "basis": "2025年産・たまねぎの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11758,7 +11767,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040442808&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "北海道",
@@ -11770,7 +11779,7 @@
       },
       "v-028": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00",
+        "checkedAt": "2026-11-29T02:24:33+00:00",
         "seasonalRegions": [
           {
             "name": "秋田",
@@ -11813,7 +11822,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-030": {
         "basis": "2025年産・しょうがの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11836,11 +11845,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-031": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-032": {
         "basis": "2025年産・アスパラガスの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11863,11 +11872,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-033": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-034": {
         "basis": "2025年産・ふきの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11890,11 +11899,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-035": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-036": {
         "basis": "2025年産・そらまめの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11917,7 +11926,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-037": {
         "basis": "2025年産・えだまめの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11940,7 +11949,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-038": {
         "basis": "2025年産・さやえんどうの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -11963,7 +11972,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-039": {
         "basis": "2025年産・さやいんげんの都道府県別収穫量上位3県（過年度の産地構成）。さやいんげん全体の参考値であり品種別順位ではありません",
@@ -11986,23 +11995,23 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-040": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-041": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-042": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-043": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-044": {
         "basis": "2025年産・しゅんぎくの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12025,7 +12034,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-045": {
         "basis": "2025年産・みずなの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12048,7 +12057,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-046": {
         "basis": "2025年産・セルリーの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12071,7 +12080,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-047": {
         "basis": "2025年産・ちんげんさいの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12094,11 +12103,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-048": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-049": {
         "basis": "2025年産・にんにくの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12121,11 +12130,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-050": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-051": {
         "basis": "2025年産・さやいんげんの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12148,11 +12157,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-052": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "v-053": {
         "basis": "2025年産・かぼちゃの都道府県別収穫量上位3県（過年度の産地構成）。かぼちゃ全体の参考値であり品種別順位ではありません",
@@ -12175,7 +12184,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-054": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12192,7 +12201,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-055": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12215,35 +12224,35 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-056": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-057": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-058": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-059": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-060": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-061": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-062": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-063": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12266,7 +12275,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-064": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12289,7 +12298,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-065": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）。ぶどう全体の参考値であり品種別順位ではありません",
@@ -12312,7 +12321,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-066": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）。ぶどう全体の参考値であり品種別順位ではありません",
@@ -12335,7 +12344,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-067": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12358,7 +12367,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-068": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12375,7 +12384,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-069": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12398,11 +12407,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-070": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-071": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12425,7 +12434,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-072": {
         "basis": "2025年産・いちごの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12448,7 +12457,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-073": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12471,7 +12480,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-074": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12494,7 +12503,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-075": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12508,11 +12517,11 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-076": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-077": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12535,7 +12544,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-078": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12558,7 +12567,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-079": {
         "basis": "2025年産・すいかの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12581,7 +12590,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-080": {
         "basis": "2025年産・メロンの都道府県別収穫量上位3県（過年度の産地構成）",
@@ -12604,19 +12613,19 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-081": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-082": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-083": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-084": {
         "basis": "2024年産果樹生産出荷統計・収穫量の主産県（過年度の産地構成）",
@@ -12627,7 +12636,7 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040387925",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-085": {
         "basis": "2025年産・いちごの都道府県別収穫量上位3県（過年度の産地構成）。いちご全体の参考値であり品種別順位ではありません",
@@ -12650,66 +12659,69 @@
           }
         ],
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475795&ext=xls",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-086": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-087": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-088": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-089": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-090": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-091": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-092": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-093": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-094": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
         "regions": [
           {
+            "name": "道東・三陸・常磐海域（対象漁業・魚群の詳細はPDF参照）"
+          },
+          {
             "name": "道東・三陸・常磐海域の南下回遊群・さんま棒受網漁業"
           }
         ],
-        "sourceUrl": "https://www.jafic.or.jp/information/2026/11/09/post-5/",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "sourceUrl": "https://www.jafic.or.jp/information/2026/11/19/post-5/",
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-095": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
         "regions": [
           {
-            "name": "資料に記載の魚種・海域・対象期間"
+            "name": "常磐・三陸沖の近海カツオ一本釣り・まき網漁業"
           },
           {
-            "name": "常磐・三陸沖の近海カツオ一本釣り・まき網漁業"
+            "name": "資料に記載の魚種・海域・対象期間"
           }
         ],
         "sourceUrl": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20260629_katsuo.html",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-096": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-097": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
@@ -12722,7 +12734,7 @@
           }
         ],
         "sourceUrl": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20261028_ukiuo-tsushima-1st.html",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-098": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
@@ -12735,7 +12747,7 @@
           }
         ],
         "sourceUrl": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20261028_ukiuo-tsushima-1st.html",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-099": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
@@ -12751,11 +12763,11 @@
           }
         ],
         "sourceUrl": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20260630_katakuchi-2nd.html",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-100": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-101": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
@@ -12768,127 +12780,127 @@
           }
         ],
         "sourceUrl": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20261111_buri.html",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-102": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-103": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-104": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-105": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-106": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-107": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-108": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-109": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-110": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-111": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-112": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-113": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-114": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-115": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-116": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-117": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-118": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-119": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-120": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-121": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-122": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-123": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-124": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-125": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-126": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-127": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-128": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-129": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-130": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-131": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-132": {
         "basis": "公的水産資料で確認した対象海域・地域（漁獲量順位ではありません）",
@@ -12901,55 +12913,55 @@
           }
         ],
         "sourceUrl": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20260930_surume-pac-2nd.html",
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-133": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-134": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-135": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-136": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-137": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-138": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-139": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-140": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-141": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-142": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-143": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       },
       "f-144": {
         "regions": [],
-        "checkedAt": "2026-11-28T02:26:09+00:00"
+        "checkedAt": "2026-11-29T02:24:33+00:00"
       }
     },
     "sourcePlanningWarnings": [],
@@ -12986,12 +12998,13 @@
       "f-069": "2026-11-28T02:27:26+00:00"
     },
     "newsDiscoveryLastRun": {
-      "checkedAt": "2026-11-28T02:27:21+00:00",
+      "checkedAt": "2026-11-29T02:25:36+00:00",
       "articleAttempts": 6,
-      "sourceItems": 1,
+      "sourceItems": 0,
       "errors": [
+        "htb: HTTPError",
         "sakuranbo: HTTPError",
-        "htb: HTTPError"
+        "atv: publication_date_unconfirmed_or_old"
       ]
     }
   },
@@ -15012,7 +15025,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -17442,7 +17455,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -19872,7 +19885,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -22302,7 +22315,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -24732,7 +24745,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -27162,7 +27175,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -29592,7 +29605,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -32022,7 +32035,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -34452,7 +34465,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -36882,7 +36895,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -39312,7 +39325,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -41742,7 +41755,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -44172,7 +44185,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -46603,7 +46616,7 @@
       "periodStart": "2026-10-11",
       "periodEnd": "2026-10-20",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "statisticalItem": "ふき",
@@ -48840,7 +48853,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -51270,7 +51283,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -53700,7 +53713,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -56130,7 +56143,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -58560,7 +58573,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -60990,7 +61003,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -63420,7 +63433,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -65850,7 +65863,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -68280,7 +68293,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -70710,7 +70723,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -73140,7 +73153,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -75570,7 +75583,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -78000,7 +78013,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -80430,7 +80443,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -81985,7 +81998,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -84415,7 +84428,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -86845,7 +86858,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -89275,7 +89288,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -91705,7 +91718,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -94135,7 +94148,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -96565,7 +96578,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -98995,7 +99008,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -101425,7 +101438,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -103855,7 +103868,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -106285,7 +106298,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -108715,7 +108728,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -111145,7 +111158,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -113575,7 +113588,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -116005,7 +116018,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -118032,7 +118045,7 @@
       "periodStart": "2026-10-11",
       "periodEnd": "2026-10-20",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "statisticalItem": "西洋なし（国産果実）",
@@ -119623,7 +119636,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -121604,7 +121617,7 @@
       "periodStart": "2026-10-11",
       "periodEnd": "2026-10-20",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "statisticalItem": "もも（国産果実）",
@@ -124793,7 +124806,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -127193,7 +127206,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -128941,7 +128954,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -129390,7 +129403,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -130422,7 +130435,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -132852,7 +132865,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -135282,7 +135295,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -137712,7 +137725,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -138903,7 +138916,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -141333,7 +141346,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -143763,7 +143776,7 @@
       "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26112h_syuyo.csv",
       "period": "2026年11月 中旬",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "sample": false,
       "market": "主要卸売市場計",
       "priceStatistic": "主要卸売市場計・卸売平均価格（円/kg）",
@@ -145371,7 +145384,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "サンマ",
       "brandDetail": "岩 手 生・110-130g/尾",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -146701,7 +146714,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "サバ",
       "brandDetail": "宮 城 －・7-10入/5kg",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -150563,7 +150576,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "アジ",
       "brandDetail": "鳥 取 中・180-220g/尾",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -154425,7 +154438,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "イワシ",
       "brandDetail": "鹿児島 ほ か －・60-100g/尾",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -158275,7 +158288,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "カツオ",
       "brandDetail": "鹿児島 －・4-5kg/尾",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -162101,7 +162114,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "マグロ",
       "brandDetail": "各 地 生・-",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -165903,7 +165916,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "カレイ",
       "brandDetail": "北海道 マ・-",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -169441,7 +169454,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "キンメダイ",
       "brandDetail": "東京ほか －・0.5-1.5kg/尾",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -173303,7 +173316,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "スルメイカ",
       "brandDetail": "青森ほか －・20-25入/5kg",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -177165,7 +177178,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "カキ",
       "brandDetail": "三 陸 －・-",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -179215,7 +179228,7 @@
       "periodStart": "2026-10-23",
       "periodEnd": "2026-10-29",
       "publishedAt": null,
-      "retrievedAt": "2026-11-28",
+      "retrievedAt": "2026-11-29",
       "statisticalItem": "ハマチ",
       "brandDetail": "愛媛ほか 野〆・5-6kg/尾",
       "priceStatistic": "豊洲市場・中値（円/kg）",
@@ -182987,6 +183000,128 @@
     }
   ],
   "topics": [
+    {
+      "id": "regional-alic-regions-c6e935bf005f-v-022",
+      "foodId": "v-022",
+      "title": "さといも：静岡の生育観測",
+      "summary": "2026年10月6日の静岡・磐田(JA遠州中央)の調査では、生育は平年並みに進んでいます。出荷は平年並みに進んでいます。原因は未確認です。取得・整理できた根拠だけでは、現在の状態に至った理由を特定できません。資料に原因の記載がない場合と、アプリがまだ読み取れていない場合があります。別の地域の天候を原因として補っていません。調査表の作況評価は「平年並み」です。",
+      "kind": "official_excerpt",
+      "verified": true,
+      "yearSpecific": true,
+      "sources": [
+        {
+          "name": "農畜産業振興機構・ベジ探（主要産地の作柄調査）",
+          "title": "さといも・静岡県の生育調査",
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s03/p22.html",
+          "publishedAt": null,
+          "type": "official"
+        }
+      ],
+      "publishedAt": null,
+      "observedPeriod": "2026-10-06の産地調査",
+      "sourceFingerprint": "86e6d666fb5ef85cc52a63e52f9c05fad63df77af96ff99ee5a47b9ee159c351",
+      "sourceFamily": "regional-alic-regions-c6e935bf005f",
+      "isForecast": false,
+      "periodStart": "2026-10-06",
+      "periodEnd": "2026-10-06",
+      "sourceUpdatedAt": "2026-10-27",
+      "seasonalRecord": true,
+      "reportYear": 2026,
+      "summaryVersion": 8,
+      "causeAssessment": {
+        "status": "unconfirmed",
+        "text": "原因は未確認です。取得・整理できた根拠だけでは、現在の状態に至った理由を特定できません。資料に原因の記載がない場合と、アプリがまだ読み取れていない場合があります。別の地域の天候を原因として補っていません。",
+        "basis": "原因を示す同じ産地・対象期間の記述を確認できず"
+      },
+      "causeIncludedInSummary": true,
+      "sourceType": "official",
+      "newsArticleId": null,
+      "newsReview": null,
+      "newsBodyFingerprint": null,
+      "sourceExcerpt": "2026年10月6日の静岡・磐田(JA遠州中央)",
+      "scope": "静岡・資料の調査産地／試験樹",
+      "geographicLevel": "regional",
+      "region": "静岡",
+      "reportType": "主要産地の地域観測（全国の作柄ではありません）",
+      "evidenceSections": [
+        {
+          "label": "最新の調査表の項目（整理）",
+          "text": "作況：平年並み、生育進度：平年並み、出荷進度：平年並み、作付面積・前年比：減少"
+        },
+        {
+          "label": "原因の説明に使った箇所",
+          "text": "原因を示す同じ産地・対象期間の記述を確認できず"
+        }
+      ],
+      "limitations": "資料の調査地点・品種の観測です。県全体や全国の収量・品質を代表するとは限りません。",
+      "automaticChecks": [
+        "対象年・最新調査日・産地を照合",
+        "因果表現の限定ルールで整理（認識できない原因は保留）"
+      ],
+      "aiGenerated": false,
+      "summaryProvider": null,
+      "tag": "産地調査の表・原因説明を整理（AI未使用）",
+      "retrievedAt": "2026-11-29T02:25:36+00:00"
+    },
+    {
+      "id": "discovery-ja-kumamoto-news-b1db4bba2d08-f-055",
+      "foodId": "f-055",
+      "title": "みかん：極早生ミカン「肥のあかり」初出荷 JA熊本うき",
+      "summary": "熊本県で極早生ミカン「肥後のあかり」の選果が9月中旬に宇城市で始まり、9月下旬まで出荷が続く予定である。計画出荷量は250トンで、初売り分として約40トンの選果が行われた。生育や入荷の現状に関する原因は資料から確認できない。今後の入荷状況については、計画通りに進めば9月下旬まで出荷が継続される見通しである。",
+      "kind": "ai_source_summary",
+      "verified": false,
+      "yearSpecific": true,
+      "sources": [
+        {
+          "name": "JAグループ熊本・新着情報",
+          "title": "極早生ミカン「肥のあかり」初出荷 JA熊本うき",
+          "url": "https://www.ja-kumamoto.or.jp/wp/news/janews/2026/09/43202",
+          "publishedAt": "2026-09-19",
+          "type": "official"
+        }
+      ],
+      "publishedAt": "2026-09-19",
+      "observedPeriod": "2026年9月19日公表の資料（詳細な対象期間は原文参照）",
+      "sourceFingerprint": "1c491f26e6bdaca461f2c6d483008d8266cc8564c8d64b0482b647851500a044",
+      "sourceFamily": "discovery-ja-kumamoto-news-b1db4bba2d08",
+      "isForecast": false,
+      "periodStart": null,
+      "periodEnd": null,
+      "sourceUpdatedAt": null,
+      "seasonalRecord": true,
+      "reportYear": 2026,
+      "summaryVersion": 8,
+      "causeAssessment": {
+        "status": "unconfirmed",
+        "text": "原因は未確認です。取得・整理できた根拠だけでは、現在の状態に至った理由を特定できません。資料に原因の記載がない場合と、アプリがまだ読み取れていない場合があります。別の地域の天候を原因として補っていません。",
+        "basis": "原因を示す同じ産地・対象期間の記述を確認できず"
+      },
+      "causeIncludedInSummary": false,
+      "sourceType": "official",
+      "newsArticleId": null,
+      "newsReview": null,
+      "newsBodyFingerprint": null,
+      "sourceExcerpt": "県統一ブランドの極早生ミカン「肥後のあかり」の選…",
+      "scope": "熊本県の資料に記載されたJA・産地",
+      "geographicLevel": null,
+      "region": null,
+      "reportType": "産地・海域の生育、出荷または漁況に関する記述",
+      "evidenceSections": [
+        {
+          "label": "出典の記述（対象条件は原文参照）",
+          "text": "県統一ブランドの極早生ミカン「肥後のあかり」の選…"
+        }
+      ],
+      "limitations": "記載の産地・品種・調査樹・海域に限った情報です。全国の収穫量・漁獲量を示すものではありません。公表日と情報の対象期間は一致するとは限りません。",
+      "automaticChecks": [
+        "数値の原文照合",
+        "見通しの断定化チェック"
+      ],
+      "aiGenerated": true,
+      "summaryProvider": "Gemini",
+      "tag": "Gemini要約（一次資料から・自動チェック）",
+      "retrievedAt": "2026-11-29T02:25:36+00:00"
+    },
     {
       "id": "tokyo-fruit-2026-11-4-f-063",
       "foodId": "f-063",
@@ -191538,59 +191673,6 @@
       "retrievedAt": "2026-11-17T02:28:04+00:00"
     },
     {
-      "id": "discovery-ja-kumamoto-news-b1db4bba2d08-f-055",
-      "foodId": "f-055",
-      "title": "みかん：極早生ミカン「肥のあかり」初出荷 JA熊本うき",
-      "summary": "熊本県で極早生ミカン「肥後のあかり」の選果が9月中旬に宇城市で始まり、9月下旬まで出荷が続く予定である。計画出荷量は250トンで、初売り分として約40トンの選果が行われた。生育や入荷の現状に関する原因は資料から確認できない。今後の入荷状況については、計画通りに進めば9月下旬まで出荷が継続される見通しである。",
-      "kind": "ai_source_summary",
-      "verified": false,
-      "yearSpecific": true,
-      "sources": [
-        {
-          "name": "JAグループ熊本・新着情報",
-          "title": "極早生ミカン「肥のあかり」初出荷 JA熊本うき",
-          "url": "https://www.ja-kumamoto.or.jp/wp/news/janews/2026/09/43202",
-          "publishedAt": "2026-09-19"
-        }
-      ],
-      "publishedAt": "2026-09-19",
-      "observedPeriod": "2026年9月19日公表の資料（詳細な対象期間は原文参照）",
-      "sourceFingerprint": "1c491f26e6bdaca461f2c6d483008d8266cc8564c8d64b0482b647851500a044",
-      "sourceFamily": "discovery-ja-kumamoto-news-b1db4bba2d08",
-      "isForecast": false,
-      "periodStart": null,
-      "periodEnd": null,
-      "sourceUpdatedAt": null,
-      "seasonalRecord": true,
-      "reportYear": 2026,
-      "summaryVersion": 7,
-      "causeAssessment": {
-        "status": "unconfirmed",
-        "text": "原因は未確認です。取得・整理できた根拠だけでは、現在の状態に至った理由を特定できません。資料に原因の記載がない場合と、アプリがまだ読み取れていない場合があります。別の地域の天候を原因として補っていません。",
-        "basis": "原因を示す同じ産地・対象期間の記述を確認できず"
-      },
-      "sourceExcerpt": "県統一ブランドの極早生ミカン「肥後のあかり」の選…",
-      "scope": "熊本県の資料に記載されたJA・産地",
-      "geographicLevel": null,
-      "region": null,
-      "reportType": "産地・海域の生育、出荷または漁況に関する記述",
-      "evidenceSections": [
-        {
-          "label": "出典の記述（対象条件は原文参照）",
-          "text": "県統一ブランドの極早生ミカン「肥後のあかり」の選…"
-        }
-      ],
-      "limitations": "記載の産地・品種・調査樹・海域に限った情報です。全国の収穫量・漁獲量を示すものではありません。公表日と情報の対象期間は一致するとは限りません。",
-      "automaticChecks": [
-        "数値の原文照合",
-        "見通しの断定化チェック"
-      ],
-      "aiGenerated": true,
-      "summaryProvider": "Gemini",
-      "tag": "Gemini要約（一次資料から・自動チェック）",
-      "retrievedAt": "2026-11-17T02:27:59+00:00"
-    },
-    {
       "id": "discovery-ja-kumamoto-9d1f277f1c9b-v-036",
       "foodId": "v-036",
       "title": "そらまめ：一寸ソラマメの出荷が最盛期 JAたまな",
@@ -193473,7 +193555,7 @@
   ],
   "retail": {
     "version": 1,
-    "lastAttemptAt": "2026-11-28T02:26:05+00:00",
+    "lastAttemptAt": "2026-11-29T02:24:28+00:00",
     "lastSuccessAt": "2026-11-19T02:24:23+00:00",
     "status": "partial",
     "records": [
@@ -257520,6 +257602,18 @@
         "reason": "attribution_missing"
       },
       {
+        "id": "news-7cad9330eb5f39ca",
+        "url": "https://www.sakuranbo.co.jp/news/2026/11/27/2026112700000010.html",
+        "title": "さくらんぼテレビ公式SNSアカウント",
+        "publisher": "さくらんぼテレビ",
+        "publishedAt": "2026-11-27",
+        "lastCheckedAt": "2026-11-29T02:25:36+00:00",
+        "foodIds": [],
+        "status": "held",
+        "uses": [],
+        "reason": "current_context_missing"
+      },
+      {
         "id": "news-3b8c52427f40fe1b",
         "url": "https://newsdig.tbs.co.jp/articles/mro/3113969",
         "title": "「品質や大きさは上々」石川・志賀町の名産「能登志賀ころ柿」の初検査",
@@ -257556,12 +257650,24 @@
         "reason": "current_context_missing"
       },
       {
+        "id": "news-9f044ee20cf3ccd2",
+        "url": "https://newsdig.tbs.co.jp/articles/mbs/3106898",
+        "title": "「歴史上例を見ない過剰繁殖」びわ湖に“厄介者”水面を埋め尽くす大量の水草 希少固有種にも打撃与え漁師悩ます...県が進める除去作業「先が見えん。僕が生きている間に終わるかな」",
+        "publisher": "MBSニュース",
+        "publishedAt": "2026-11-25",
+        "lastCheckedAt": "2026-11-29T02:25:35+00:00",
+        "foodIds": [],
+        "status": "held",
+        "uses": [],
+        "reason": "attribution_missing"
+      },
+      {
         "id": "news-85e9a75ae042d60c",
         "url": "https://www.sakuranbo.co.jp/news/2026/11/23/2026112300000005.html",
         "title": "さくらんぼテレビ公式SNSアカウント",
         "publisher": "さくらんぼテレビ",
         "publishedAt": "2026-11-23",
-        "lastCheckedAt": "2026-11-26T02:29:46+00:00",
+        "lastCheckedAt": "2026-11-29T02:25:36+00:00",
         "foodIds": [],
         "status": "held",
         "uses": [],
@@ -257805,7 +257911,7 @@
         ],
         "verificationLevel": "reported",
         "corroboration": [],
-        "lastCheckedAt": "2026-11-28T02:27:14+00:00",
+        "lastCheckedAt": "2026-11-29T02:25:28+00:00",
         "latestSourceStatus": "unavailable",
         "sourceChanged": false
       },
@@ -257939,16 +258045,27 @@
         "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
         "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
         "publisher": "さくらんぼテレビ",
-        "lastCheckedAt": "2026-11-28T02:27:14+00:00",
+        "lastCheckedAt": "2026-11-29T02:25:29+00:00",
         "status": "unavailable",
         "uses": [],
         "reason": "HTTPError"
+      },
+      {
+        "id": "news-002371262d256040",
+        "url": "https://newsdig.tbs.co.jp/articles/atv/226117",
+        "title": "8 冬の味覚ハタハタの姿見えず 鰺ヶ沢町で漁師「おとといは3匹。きょうはゼロ」 青...",
+        "publisher": "青森テレビ",
+        "lastCheckedAt": "2026-11-29T02:25:32+00:00",
+        "status": "unavailable",
+        "uses": [],
+        "reason": "publication_date_unconfirmed_or_old"
       }
     ],
-    "lastCheckedAt": "2026-11-28T02:27:21+00:00",
+    "lastCheckedAt": "2026-11-29T02:25:36+00:00",
     "sourceErrors": [
+      "htb: HTTPError",
       "sakuranbo: HTTPError",
-      "htb: HTTPError"
+      "atv: publication_date_unconfirmed_or_old"
     ]
   }
 }
