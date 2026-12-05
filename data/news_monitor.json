@@ -2,8 +2,8 @@
   "version": 1,
   "sources": {
     "ncc": {
-      "checkedAt": "2026-12-01T17:31:34+00:00",
-      "lastAttemptAt": "2026-12-01T17:31:34+00:00",
+      "checkedAt": "2026-12-05T09:14:51+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:51+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -14,14 +14,14 @@
       "candidates": 1
     },
     "hbc": {
-      "checkedAt": "2026-12-01T17:31:36+00:00",
-      "lastAttemptAt": "2026-12-01T17:31:36+00:00",
+      "checkedAt": "2026-12-05T09:14:54+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:54+00:00",
       "status": "ok",
-      "candidates": 0
+      "candidates": 2
     },
     "atv": {
-      "checkedAt": "2026-12-02T22:51:41+00:00",
-      "lastAttemptAt": "2026-12-02T22:51:41+00:00",
+      "checkedAt": "2026-12-05T09:14:58+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:58+00:00",
       "status": "ok",
       "candidates": 1
     },
@@ -32,14 +32,14 @@
       "candidates": 1
     },
     "sakuranbo": {
-      "checkedAt": "2026-12-01T17:31:32+00:00",
-      "lastAttemptAt": "2026-12-01T17:31:32+00:00",
+      "checkedAt": "2026-12-05T09:14:49+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:49+00:00",
       "status": "ok",
       "candidates": 2
     },
     "fnn": {
-      "checkedAt": "2026-12-02T22:51:39+00:00",
-      "lastAttemptAt": "2026-12-02T22:51:39+00:00",
+      "checkedAt": "2026-12-05T09:14:54+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:54+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -151,16 +151,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-04T02:05:45+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:58+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-04T02:05:45+00:00",
+      "lastCheckedAt": "2026-12-05T09:14:59+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-05",
+      "retryAfter": "2026-12-06",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -184,27 +184,27 @@
       "url": "https://www.ncctv.co.jp/news/article/17043505",
       "title": "夏の極端気象が農産物を直撃 葉物野菜高騰・ミカンは小ぶり傾向",
       "publisher": "NCC長崎文化放送",
-      "lastAttemptAt": "2026-12-01T17:31:36+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:58+00:00",
       "reviewedFingerprint": "141612ad2daf2dc7a6abf28bb4d9b99496084303e74cbc9b89b1686904c1f18c",
       "publishedAt": "2026-11-14",
       "fingerprint": "141612ad2daf2dc7a6abf28bb4d9b99496084303e74cbc9b89b1686904c1f18c",
-      "lastCheckedAt": "2026-12-01T17:31:36+00:00",
+      "lastCheckedAt": "2026-12-05T09:14:58+00:00",
       "status": "source_reviewed",
       "foodIds": [
         "f-055"
       ],
-      "retryAfter": "2026-12-05"
+      "retryAfter": "2026-12-08"
     },
     "news-d3fc0bf14b3a52c2": {
       "id": "news-d3fc0bf14b3a52c2",
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-04T02:05:44+00:00",
-      "lastCheckedAt": "2026-12-04T02:05:45+00:00",
+      "lastAttemptAt": "2026-12-05T09:14:59+00:00",
+      "lastCheckedAt": "2026-12-05T09:14:59+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-05"
+      "retryAfter": "2026-12-06"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -467,15 +467,56 @@
         "f-094"
       ],
       "retryAfter": "2026-12-04"
+    },
+    "news-c9832d1e018fbf06": {
+      "id": "news-c9832d1e018fbf06",
+      "url": "https://newsdig.tbs.co.jp/articles/atv/3135327",
+      "title": "アワビ密漁112個を密漁か 自営業と無職の男2人を巡回中の海保職員が現行犯逮捕 海に潜らず道具使って大ぶりのあわびを選別してとったか 青森海保",
+      "publisher": "青森テレビ",
+      "lastAttemptAt": "2026-12-05T09:14:59+00:00",
+      "publishedAt": "2026-12-04",
+      "fingerprint": "c3be52efedfe54f1b85f37fd65e5495cf2f7cbcd2a04d6733f165091e23c9740",
+      "lastCheckedAt": "2026-12-05T09:15:02+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-08"
+    },
+    "news-176c91dbe4bd108f": {
+      "id": "news-176c91dbe4bd108f",
+      "url": "https://newsdig.tbs.co.jp/articles/hbc/3134727",
+      "title": "【倒産】「大正野菜3兄弟」の一角「大正だいこん」のトップ農家が破産、2025年の不作響き負債6.1億円 北海道帯広市のオオネ道下農業【東京商工リサーチ】",
+      "publisher": "HBC北海道放送",
+      "lastAttemptAt": "2026-12-05T09:15:02+00:00",
+      "publishedAt": "2026-12-05",
+      "fingerprint": "afa64b896541c45b2c3e273870ac2ef3e9afc1d66110f17402b9d0bb0f73d7f2",
+      "lastCheckedAt": "2026-12-05T09:15:04+00:00",
+      "status": "current_context_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-08"
+    },
+    "news-90e916d9f7a7c868": {
+      "id": "news-90e916d9f7a7c868",
+      "url": "https://newsdig.tbs.co.jp/articles/hbc/3136572",
+      "title": "【不漁】北海道内サンマ水揚げ量が過去最低水準へ 前年同期比75%減少、札幌の小売価格100グラム199円で前年同期比37円高",
+      "publisher": "HBC北海道放送",
+      "lastAttemptAt": "2026-12-05T09:15:04+00:00",
+      "publishedAt": "2026-12-05",
+      "fingerprint": "65afa731483fae87bfa969191287a36b72f0cf5d96afb146e40f62331aa9e71e",
+      "lastCheckedAt": "2026-12-05T09:15:07+00:00",
+      "status": "awaiting_summary",
+      "foodIds": [
+        "f-094"
+      ],
+      "retryAfter": "2026-12-05"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-04T02:05:51+00:00",
-    "articleAttempts": 5,
-    "sourceItems": 1,
+    "checkedAt": "2026-12-05T09:15:07+00:00",
+    "articleAttempts": 6,
+    "sourceItems": 2,
     "errors": [
-      "sakuranbo: HTTPError",
-      "htb: HTTPError"
+      "htb: HTTPError",
+      "sakuranbo: HTTPError"
     ]
   }
 }

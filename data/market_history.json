@@ -25947,6 +25947,76 @@
         "キウイフルーツ": 707.0
       },
       "schemaVersion": 2
+    },
+    "2026-11-3": {
+      "stamp": [
+        2026,
+        11,
+        3
+      ],
+      "sourceUrl": "https://www.maff.go.jp/j/tokei/syohi/shunbetu/2026/csv/26113h_syuyo.csv",
+      "values": {
+        "だいこん": 111.0,
+        "かぶ": 172.0,
+        "にんじん": 156.0,
+        "ごぼう": 295.0,
+        "たけのこ": 2389.0,
+        "れんこん": 426.0,
+        "はくさい": 97.0,
+        "水菜": 506.0,
+        "小松菜": 408.0,
+        "チンゲンサイ": 403.0,
+        "キャベツ": 105.0,
+        "ほうれんそう": 736.0,
+        "長ねぎ": 397.0,
+        "ふき": 473.0,
+        "春菊": 839.0,
+        "にら": 977.0,
+        "セロリ": 306.0,
+        "アスパラガス": 2024.0,
+        "カリフラワー": 285.0,
+        "ブロッコリー": 506.0,
+        "レタス": 238.0,
+        "きゅうり": 504.0,
+        "かぼちゃ": 232.0,
+        "なす": 498.0,
+        "トマト": 587.0,
+        "ミニトマト": 682.0,
+        "ピーマン": 566.0,
+        "とうもろこし": 337.0,
+        "さやいんげん": 974.0,
+        "さやえんどう": 1711.0,
+        "そらまめ": 1485.0,
+        "えだまめ": 1481.0,
+        "さつまいも": 306.0,
+        "じゃがいも": 135.0,
+        "さといも": 375.0,
+        "たまねぎ": 82.0,
+        "にんにく": 1236.0,
+        "しょうが": 936.0,
+        "しいたけ": 1083.0,
+        "えのきたけ": 366.0,
+        "しめじ": 608.0,
+        "みかん": 359.0,
+        "はっさく": 283.0,
+        "りんご": 447.0,
+        "なし": 470.0,
+        "洋なし": 473.0,
+        "かき": 362.0,
+        "もも": 3144.0,
+        "ぶどう": 1607.0,
+        "巨峰": 1586.0,
+        "シャインマスカット": 1705.0,
+        "くり": 1845.0,
+        "いちご": 2577.0,
+        "メロン": 912.0,
+        "すいか": 279.0,
+        "パイナップル": 254.0,
+        "レモン": 449.0,
+        "グレープフルーツ": 328.0,
+        "キウイフルーツ": 713.0
+      },
+      "schemaVersion": 2
     }
   },
   "fish": {
@@ -55896,6 +55966,115 @@
           "price": 4226,
           "yearAgoRatio": 126,
           "previousRatio": 96,
+          "brandLabel": "－",
+          "brandDetail": "三 陸 －・-",
+          "pieceWeightKg": null,
+          "pieceWeightSpec": "-"
+        }
+      }
+    },
+    "2026-12-1": {
+      "stamp": [
+        2026,
+        12,
+        1
+      ],
+      "sourceUrl": "https://www.shijou.metro.tokyo.lg.jp/documents/d/shijou/2026121-pdf",
+      "values": {
+        "マグロ": {
+          "price": 6085,
+          "yearAgoRatio": 129,
+          "previousRatio": 121,
+          "brandLabel": "生",
+          "brandDetail": "各 地 生・-",
+          "pieceWeightKg": null,
+          "pieceWeightSpec": "-"
+        },
+        "アジ": {
+          "price": 724,
+          "yearAgoRatio": 116,
+          "previousRatio": 96,
+          "brandLabel": "中",
+          "brandDetail": "鳥取ほか 中・200-300g/尾",
+          "pieceWeightKg": 0.25,
+          "pieceWeightSpec": "200-300g/尾"
+        },
+        "サバ": {
+          "price": 853,
+          "yearAgoRatio": 141,
+          "previousRatio": 97,
+          "brandLabel": "－",
+          "brandDetail": "宮 城 －・7-10入/5kg",
+          "pieceWeightKg": 0.58823529,
+          "pieceWeightSpec": "7-10入/5kg"
+        },
+        "イワシ": {
+          "price": 659,
+          "yearAgoRatio": 142,
+          "previousRatio": 125,
+          "brandLabel": "－",
+          "brandDetail": "鹿児島 ほ か －・80-100g/尾",
+          "pieceWeightKg": 0.09,
+          "pieceWeightSpec": "80-100g/尾"
+        },
+        "スルメイカ": {
+          "price": 1296,
+          "yearAgoRatio": 86,
+          "previousRatio": 105,
+          "brandLabel": "－",
+          "brandDetail": "青森ほか －・20-25入/5kg",
+          "pieceWeightKg": 0.22222222,
+          "pieceWeightSpec": "20-25入/5kg"
+        },
+        "サンマ": {
+          "price": 918,
+          "yearAgoRatio": 167,
+          "previousRatio": 94,
+          "brandLabel": "生",
+          "brandDetail": "岩 手 生・110-130g/尾",
+          "pieceWeightKg": 0.12,
+          "pieceWeightSpec": "110-130g/尾"
+        },
+        "カレイ": {
+          "price": 594,
+          "yearAgoRatio": 122,
+          "previousRatio": 94,
+          "brandLabel": "マ",
+          "brandDetail": "北海道 マ・-",
+          "pieceWeightKg": null,
+          "pieceWeightSpec": "-"
+        },
+        "ハマチ": {
+          "price": 1728,
+          "yearAgoRatio": 86,
+          "previousRatio": 100,
+          "brandLabel": "野〆",
+          "brandDetail": "愛媛ほか 野〆・5-6kg/尾",
+          "pieceWeightKg": 5.5,
+          "pieceWeightSpec": "5-6kg/尾"
+        },
+        "カツオ": {
+          "price": 2052,
+          "yearAgoRatio": 177,
+          "previousRatio": 110,
+          "brandLabel": "－",
+          "brandDetail": "鹿児島 －・4-5kg/尾",
+          "pieceWeightKg": 4.5,
+          "pieceWeightSpec": "4-5kg/尾"
+        },
+        "キンメダイ": {
+          "price": 2290,
+          "yearAgoRatio": 119,
+          "previousRatio": 91,
+          "brandLabel": "－",
+          "brandDetail": "東京ほか －・0.5-1.5kg/尾",
+          "pieceWeightKg": 1.0,
+          "pieceWeightSpec": "0.5-1.5kg/尾"
+        },
+        "カキ": {
+          "price": 3458,
+          "yearAgoRatio": 110,
+          "previousRatio": 82,
           "brandLabel": "－",
           "brandDetail": "三 陸 －・-",
           "pieceWeightKg": null,
