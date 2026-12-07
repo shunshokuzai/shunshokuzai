@@ -2,16 +2,16 @@
   "version": 1,
   "sources": {
     "ncc": {
-      "checkedAt": "2026-12-05T09:14:51+00:00",
-      "lastAttemptAt": "2026-12-05T09:14:51+00:00",
+      "checkedAt": "2026-12-07T09:57:19+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:19+00:00",
       "status": "ok",
       "candidates": 0
     },
     "htb": {
-      "checkedAt": "2026-12-04T02:05:40+00:00",
-      "lastAttemptAt": "2026-12-04T02:05:40+00:00",
+      "checkedAt": "2026-12-07T09:57:14+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:14+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 2
     },
     "hbc": {
       "checkedAt": "2026-12-05T09:14:54+00:00",
@@ -32,8 +32,8 @@
       "candidates": 0
     },
     "sakuranbo": {
-      "checkedAt": "2026-12-05T09:14:49+00:00",
-      "lastAttemptAt": "2026-12-05T09:14:49+00:00",
+      "checkedAt": "2026-12-07T09:57:17+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:17+00:00",
       "status": "ok",
       "candidates": 2
     },
@@ -68,14 +68,14 @@
       "candidates": 1
     },
     "uty": {
-      "checkedAt": "2026-12-04T02:05:41+00:00",
-      "lastAttemptAt": "2026-12-04T02:05:41+00:00",
+      "checkedAt": "2026-12-07T09:57:16+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:16+00:00",
       "status": "ok",
       "candidates": 1
     },
     "mro": {
-      "checkedAt": "2026-12-04T02:05:44+00:00",
-      "lastAttemptAt": "2026-12-04T02:05:44+00:00",
+      "checkedAt": "2026-12-07T09:57:17+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:17+00:00",
       "status": "ok",
       "candidates": 0
     }
@@ -151,16 +151,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-06T08:59:38+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:20+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-06T08:59:38+00:00",
+      "lastCheckedAt": "2026-12-07T09:57:20+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-07",
+      "retryAfter": "2026-12-08",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -200,11 +200,11 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-05T09:14:59+00:00",
-      "lastCheckedAt": "2026-12-05T09:14:59+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:19+00:00",
+      "lastCheckedAt": "2026-12-07T09:57:20+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-06"
+      "retryAfter": "2026-12-08"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -445,13 +445,13 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/12/01/2026120100000009.html",
       "title": "さくらんぼテレビ公式SNSアカウント",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-01T17:31:37+00:00",
+      "lastAttemptAt": "2026-12-07T09:57:23+00:00",
       "publishedAt": "2026-12-01",
-      "fingerprint": "fd530b0bd9d1a080359ea9d3b60b13735fc8998e34bfd9d72b6f2ca0a0a88eec",
-      "lastCheckedAt": "2026-12-01T17:31:38+00:00",
+      "fingerprint": "ddb5fe104d5ff0567c7d6aa1734efb93819372f9844b97fba8c3050d47025697",
+      "lastCheckedAt": "2026-12-07T09:57:23+00:00",
       "status": "current_context_missing",
       "foodIds": [],
-      "retryAfter": "2026-12-05"
+      "retryAfter": "2026-12-10"
     },
     "news-6f8dafdd989099ce": {
       "id": "news-6f8dafdd989099ce",
@@ -508,13 +508,53 @@
         "f-094"
       ],
       "retryAfter": "2026-12-05"
+    },
+    "news-ec596b3d255bb36d": {
+      "id": "news-ec596b3d255bb36d",
+      "url": "https://www.htb.co.jp/news/archives_40804.html",
+      "title": "不漁に負けるな!知床の漁師が札幌で直売イベント 名物「鮭いくら丼」振る舞う",
+      "publisher": "HTB北海道ニュース",
+      "lastAttemptAt": "2026-12-07T09:57:20+00:00",
+      "publishedAt": "2026-12-07",
+      "fingerprint": "c481db5214132890dd892b1a3081736aee105cb9c819ab781e2e1d2cc3e0de12",
+      "lastCheckedAt": "2026-12-07T09:57:21+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-10"
+    },
+    "news-8db925b02433d86c": {
+      "id": "news-8db925b02433d86c",
+      "url": "https://www.htb.co.jp/news/archives_40808.html",
+      "title": "「個人的な付き合い」サケ3匹を漁業関係者から無償で受け取る 北見市副市長が謝罪も続投方針",
+      "publisher": "HTB北海道ニュース",
+      "lastAttemptAt": "2026-12-07T09:57:21+00:00",
+      "publishedAt": "2026-12-07",
+      "fingerprint": "096cd50f4c2230a027e66c9ef13af350fc843ab37e27d6f2fb17c9c50be31e2e",
+      "lastCheckedAt": "2026-12-07T09:57:22+00:00",
+      "status": "attribution_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-10"
+    },
+    "news-5045afb6a4cc0249": {
+      "id": "news-5045afb6a4cc0249",
+      "url": "https://www.sakuranbo.co.jp/news/2026/12/04/2026120400000012.html",
+      "title": "さくらんぼテレビ公式SNSアカウント",
+      "publisher": "さくらんぼテレビ",
+      "lastAttemptAt": "2026-12-07T09:57:22+00:00",
+      "publishedAt": "2026-12-04",
+      "fingerprint": "764eb0fe0a1dc9c991ea9cca9e7ec6c1657e70f8228e236ad247401a74dabb8b",
+      "lastCheckedAt": "2026-12-07T09:57:23+00:00",
+      "status": "current_context_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-10"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-06T08:59:38+00:00",
+    "checkedAt": "2026-12-07T09:57:23+00:00",
     "articleAttempts": 6,
-    "sourceItems": 6,
+    "sourceItems": 0,
     "errors": [
+      "sakuranbo: HTTPError",
       "htb: HTTPError"
     ]
   }
