@@ -14,20 +14,20 @@
       "candidates": 2
     },
     "hbc": {
-      "checkedAt": "2026-12-05T09:14:54+00:00",
-      "lastAttemptAt": "2026-12-05T09:14:54+00:00",
+      "checkedAt": "2026-12-08T11:56:52+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:52+00:00",
+      "status": "ok",
+      "candidates": 3
+    },
+    "atv": {
+      "checkedAt": "2026-12-08T11:56:54+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:54+00:00",
       "status": "ok",
       "candidates": 2
     },
-    "atv": {
-      "checkedAt": "2026-12-05T09:14:58+00:00",
-      "lastAttemptAt": "2026-12-05T09:14:58+00:00",
-      "status": "ok",
-      "candidates": 1
-    },
     "mbs": {
-      "checkedAt": "2026-12-06T08:59:19+00:00",
-      "lastAttemptAt": "2026-12-06T08:59:19+00:00",
+      "checkedAt": "2026-12-08T11:56:56+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:56+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -38,14 +38,14 @@
       "candidates": 2
     },
     "fnn": {
-      "checkedAt": "2026-12-05T09:14:54+00:00",
-      "lastAttemptAt": "2026-12-05T09:14:54+00:00",
+      "checkedAt": "2026-12-08T11:56:51+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:51+00:00",
       "status": "ok",
       "candidates": 0
     },
     "itv": {
-      "checkedAt": "2026-12-06T08:59:20+00:00",
-      "lastAttemptAt": "2026-12-06T08:59:20+00:00",
+      "checkedAt": "2026-12-08T11:56:56+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:56+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -151,16 +151,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-07T09:57:20+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:58+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-07T09:57:20+00:00",
+      "lastCheckedAt": "2026-12-08T11:56:58+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-08",
+      "retryAfter": "2026-12-09",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -184,27 +184,26 @@
       "url": "https://www.ncctv.co.jp/news/article/17043505",
       "title": "夏の極端気象が農産物を直撃 葉物野菜高騰・ミカンは小ぶり傾向",
       "publisher": "NCC長崎文化放送",
-      "lastAttemptAt": "2026-12-05T09:14:58+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:56+00:00",
       "reviewedFingerprint": "141612ad2daf2dc7a6abf28bb4d9b99496084303e74cbc9b89b1686904c1f18c",
       "publishedAt": "2026-11-14",
-      "fingerprint": "141612ad2daf2dc7a6abf28bb4d9b99496084303e74cbc9b89b1686904c1f18c",
-      "lastCheckedAt": "2026-12-05T09:14:58+00:00",
-      "status": "source_reviewed",
-      "foodIds": [
-        "f-055"
-      ],
-      "retryAfter": "2026-12-08"
+      "fingerprint": "1bb54f1b1ad25fec76d9d1a6b80a0eb64a43a36904039cb6f89c30e7d7afcf85",
+      "lastCheckedAt": "2026-12-08T11:56:58+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-11",
+      "reviewChanged": true
     },
     "news-d3fc0bf14b3a52c2": {
       "id": "news-d3fc0bf14b3a52c2",
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-07T09:57:19+00:00",
-      "lastCheckedAt": "2026-12-07T09:57:20+00:00",
+      "lastAttemptAt": "2026-12-08T11:56:58+00:00",
+      "lastCheckedAt": "2026-12-08T11:56:59+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-08"
+      "retryAfter": "2026-12-09"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -547,15 +546,54 @@
       "status": "current_context_missing",
       "foodIds": [],
       "retryAfter": "2026-12-10"
+    },
+    "news-1acdfe1352811a3f": {
+      "id": "news-1acdfe1352811a3f",
+      "url": "https://newsdig.tbs.co.jp/articles/atv/3140574",
+      "title": "収穫間近のリンゴ約80個を窃盗した罪で鳶工の男(22)を起訴 青森地検弘前支部",
+      "publisher": "青森テレビ",
+      "lastAttemptAt": "2026-12-08T11:56:59+00:00",
+      "publishedAt": "2026-12-07",
+      "fingerprint": "1b77f0c126a8c21eb671a8f8a77a33425c71a05b23c90a6dc4fff7867a2e9ed7",
+      "lastCheckedAt": "2026-12-08T11:57:02+00:00",
+      "status": "attribution_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-11"
+    },
+    "news-7df9ed20054ce485": {
+      "id": "news-7df9ed20054ce485",
+      "url": "https://newsdig.tbs.co.jp/articles/hbc/3139761",
+      "title": "「鮭いくら丼」50食無料配布 3時間以上前から行列 8日も開催 知床・斜里町の漁師が集結「鮭漁師祭り」",
+      "publisher": "HBC北海道放送",
+      "lastAttemptAt": "2026-12-08T11:57:02+00:00",
+      "publishedAt": "2026-12-07",
+      "fingerprint": "7aa69e7d635a3cf15f250c28406bc072d44f9d24cd987cc3bc0598bf0d348cef",
+      "lastCheckedAt": "2026-12-08T11:57:04+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-11"
+    },
+    "news-1c2fabbfcfd705e3": {
+      "id": "news-1c2fabbfcfd705e3",
+      "url": "https://newsdig.tbs.co.jp/articles/hbc/3141637",
+      "title": "不漁に負けるな 今冬も鮭とばが空を舞う 名物ゴンドラ「とば号」運行開始 地元の伝統絶やさず寒干し 北海道・登別温泉",
+      "publisher": "HBC北海道放送",
+      "lastAttemptAt": "2026-12-08T11:57:04+00:00",
+      "publishedAt": "2026-12-08",
+      "fingerprint": "efd52ab4534eb3924a4e9e084c206874758d07246574b6b7a015632b644dd7e7",
+      "lastCheckedAt": "2026-12-08T11:57:07+00:00",
+      "status": "attribution_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-11"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-07T09:57:23+00:00",
+    "checkedAt": "2026-12-08T11:57:07+00:00",
     "articleAttempts": 6,
     "sourceItems": 0,
     "errors": [
-      "sakuranbo: HTTPError",
-      "htb: HTTPError"
+      "htb: HTTPError",
+      "sakuranbo: HTTPError"
     ]
   }
 }
