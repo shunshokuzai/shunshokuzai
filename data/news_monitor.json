@@ -2,8 +2,8 @@
   "version": 1,
   "sources": {
     "ncc": {
-      "checkedAt": "2026-12-07T09:57:19+00:00",
-      "lastAttemptAt": "2026-12-07T09:57:19+00:00",
+      "checkedAt": "2026-12-10T15:29:13+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:13+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -14,10 +14,10 @@
       "candidates": 2
     },
     "hbc": {
-      "checkedAt": "2026-12-08T11:56:52+00:00",
-      "lastAttemptAt": "2026-12-08T11:56:52+00:00",
+      "checkedAt": "2026-12-10T15:29:16+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:16+00:00",
       "status": "ok",
-      "candidates": 3
+      "candidates": 0
     },
     "atv": {
       "checkedAt": "2026-12-08T11:56:54+00:00",
@@ -32,16 +32,16 @@
       "candidates": 0
     },
     "sakuranbo": {
-      "checkedAt": "2026-12-07T09:57:17+00:00",
-      "lastAttemptAt": "2026-12-07T09:57:17+00:00",
+      "checkedAt": "2026-12-10T15:29:10+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:10+00:00",
       "status": "ok",
-      "candidates": 2
+      "candidates": 1
     },
     "fnn": {
-      "checkedAt": "2026-12-08T11:56:51+00:00",
-      "lastAttemptAt": "2026-12-08T11:56:51+00:00",
+      "checkedAt": "2026-12-10T15:29:14+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:14+00:00",
       "status": "ok",
-      "candidates": 0
+      "candidates": 2
     },
     "itv": {
       "checkedAt": "2026-12-08T11:56:56+00:00",
@@ -74,8 +74,8 @@
       "candidates": 2
     },
     "mro": {
-      "checkedAt": "2026-12-07T09:57:17+00:00",
-      "lastAttemptAt": "2026-12-07T09:57:17+00:00",
+      "checkedAt": "2026-12-10T15:29:13+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:13+00:00",
       "status": "ok",
       "candidates": 0
     }
@@ -134,17 +134,17 @@
       "url": "https://www.fnn.jp/articles/-/1147542",
       "title": "11月なのに半袖 都心など季節外れの「夏日」も週末は“立冬寒波” 北日本は“冬の嵐” 長雨でシャインマスカット生育遅れも「甘い」",
       "publisher": "FNNプライムオンライン（各局の取材）",
-      "lastAttemptAt": "2026-12-09T12:57:40+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:17+00:00",
       "reviewedFingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
       "publishedAt": "2026-11-06",
       "fingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
-      "lastCheckedAt": "2026-12-09T12:57:41+00:00",
+      "lastCheckedAt": "2026-12-10T15:29:17+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-065",
         "f-071"
       ],
-      "retryAfter": "2026-12-10",
+      "retryAfter": "2026-12-12",
       "error": "HTTPError"
     },
     "news-fd2223cbe1cf829e": {
@@ -152,16 +152,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-09T12:57:42+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:17+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-09T12:57:43+00:00",
+      "lastCheckedAt": "2026-12-10T15:29:17+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-10",
+      "retryAfter": "2026-12-12",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -185,14 +185,14 @@
       "url": "https://www.ncctv.co.jp/news/article/17043505",
       "title": "夏の極端気象が農産物を直撃 葉物野菜高騰・ミカンは小ぶり傾向",
       "publisher": "NCC長崎文化放送",
-      "lastAttemptAt": "2026-12-08T11:56:56+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:16+00:00",
       "reviewedFingerprint": "141612ad2daf2dc7a6abf28bb4d9b99496084303e74cbc9b89b1686904c1f18c",
       "publishedAt": "2026-11-14",
       "fingerprint": "1bb54f1b1ad25fec76d9d1a6b80a0eb64a43a36904039cb6f89c30e7d7afcf85",
-      "lastCheckedAt": "2026-12-08T11:56:58+00:00",
+      "lastCheckedAt": "2026-12-10T15:29:16+00:00",
       "status": "multiple_foods_need_review",
       "foodIds": [],
-      "retryAfter": "2026-12-11",
+      "retryAfter": "2026-12-14",
       "reviewChanged": true
     },
     "news-d3fc0bf14b3a52c2": {
@@ -200,11 +200,11 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-08T11:56:58+00:00",
-      "lastCheckedAt": "2026-12-08T11:56:59+00:00",
+      "lastAttemptAt": "2026-12-10T15:29:16+00:00",
+      "lastCheckedAt": "2026-12-10T15:29:17+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-09"
+      "retryAfter": "2026-12-12"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -586,13 +586,40 @@
       "status": "attribution_missing",
       "foodIds": [],
       "retryAfter": "2026-12-11"
+    },
+    "news-34b08719ad009532": {
+      "id": "news-34b08719ad009532",
+      "url": "https://www.fnn.jp/articles/-/1169266",
+      "title": "【サケ不漁】“ふるさと納税”がピンチ 返礼品のイクラが用意できず...北海道産から海外産にシフト 受け付け停止の自治体も...“鮭いくら丼”無料配布のイベントには朝6時から行列が",
+      "publisher": "FNNプライムオンライン（各局の取材）",
+      "lastAttemptAt": "2026-12-10T15:29:17+00:00",
+      "publishedAt": "2026-12-10",
+      "fingerprint": "a3a0c2b382a72c06d676c8cdabd57b005607df04e5a6af02e76ecfcc8c1543de",
+      "lastCheckedAt": "2026-12-10T15:29:18+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-14"
+    },
+    "news-44bc5367eaa3959f": {
+      "id": "news-44bc5367eaa3959f",
+      "url": "https://www.fnn.jp/articles/-/1169277",
+      "title": "クリスマスケーキ“主役“不在の危機 暖冬でイチゴ出荷ピークが前倒し 「不足するのは目に見えている」 ミカンも心配",
+      "publisher": "FNNプライムオンライン（各局の取材）",
+      "lastAttemptAt": "2026-12-10T15:29:18+00:00",
+      "publishedAt": "2026-12-10",
+      "fingerprint": "bea34d5ef30ee646d50d057834bab87463e18b5142e49f685e81b34b5aa76550",
+      "lastCheckedAt": "2026-12-10T15:29:19+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-14"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-09T12:57:43+00:00",
+    "checkedAt": "2026-12-10T15:29:19+00:00",
     "articleAttempts": 6,
-    "sourceItems": 4,
+    "sourceItems": 0,
     "errors": [
+      "sakuranbo: HTTPError",
       "fnn: HTTPError",
       "htb: HTTPError"
     ]
