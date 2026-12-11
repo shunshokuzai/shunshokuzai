@@ -56081,6 +56081,106 @@
           "pieceWeightSpec": "-"
         }
       }
+    },
+    "2026-12-2": {
+      "stamp": [
+        2026,
+        12,
+        2
+      ],
+      "sourceUrl": "https://www.shijou.metro.tokyo.lg.jp/documents/d/shijou/2026122-2-pdf",
+      "values": {
+        "マグロ": {
+          "price": 5601,
+          "yearAgoRatio": 104,
+          "previousRatio": 92,
+          "brandLabel": "生",
+          "brandDetail": "各 地 生・-",
+          "pieceWeightKg": null,
+          "pieceWeightSpec": "-"
+        },
+        "アジ": {
+          "price": 788,
+          "yearAgoRatio": 114,
+          "previousRatio": 109,
+          "brandLabel": "中",
+          "brandDetail": "鳥取ほか 中・200-250g/尾",
+          "pieceWeightKg": 0.225,
+          "pieceWeightSpec": "200-250g/尾"
+        },
+        "サバ": {
+          "price": 821,
+          "yearAgoRatio": 112,
+          "previousRatio": 96,
+          "brandLabel": "－",
+          "brandDetail": "三 重 －・7-10入/5kg",
+          "pieceWeightKg": 0.58823529,
+          "pieceWeightSpec": "7-10入/5kg"
+        },
+        "イワシ": {
+          "price": 788,
+          "yearAgoRatio": 155,
+          "previousRatio": 120,
+          "brandLabel": "－",
+          "brandDetail": "鹿児島 －・50-100g/尾",
+          "pieceWeightKg": 0.075,
+          "pieceWeightSpec": "50-100g/尾"
+        },
+        "スルメイカ": {
+          "price": 1261,
+          "yearAgoRatio": 92,
+          "previousRatio": 97,
+          "brandLabel": "－",
+          "brandDetail": "岩手ほか －・20-25入/5kg",
+          "pieceWeightKg": 0.22222222,
+          "pieceWeightSpec": "20-25入/5kg"
+        },
+        "カレイ": {
+          "price": 648,
+          "yearAgoRatio": 115,
+          "previousRatio": 109,
+          "brandLabel": "マ",
+          "brandDetail": "北海道 マ・-",
+          "pieceWeightKg": null,
+          "pieceWeightSpec": "-"
+        },
+        "ハマチ": {
+          "price": 1728,
+          "yearAgoRatio": 86,
+          "previousRatio": 100,
+          "brandLabel": "野〆",
+          "brandDetail": "愛媛ほか 野〆・5-6kg/尾",
+          "pieceWeightKg": 5.5,
+          "pieceWeightSpec": "5-6kg/尾"
+        },
+        "カツオ": {
+          "price": 2106,
+          "yearAgoRatio": 143,
+          "previousRatio": 103,
+          "brandLabel": "－",
+          "brandDetail": "鹿児島 －・4-5kg/尾",
+          "pieceWeightKg": 4.5,
+          "pieceWeightSpec": "4-5kg/尾"
+        },
+        "キンメダイ": {
+          "price": 2441,
+          "yearAgoRatio": 130,
+          "previousRatio": 107,
+          "brandLabel": "－",
+          "brandDetail": "東京ほか －・0.5-1.5kg/尾",
+          "pieceWeightKg": 1.0,
+          "pieceWeightSpec": "0.5-1.5kg/尾"
+        },
+        "カキ": {
+          "price": 3808,
+          "yearAgoRatio": 112,
+          "previousRatio": 110,
+          "brandLabel": "－",
+          "brandDetail": "三 陸 －・-",
+          "pieceWeightKg": null,
+          "pieceWeightSpec": "-"
+        }
+      }
     }
   },
   "backfillFailures": {}
