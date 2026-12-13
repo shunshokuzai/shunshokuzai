@@ -14,22 +14,22 @@
       "candidates": 0
     },
     "hbc": {
-      "checkedAt": "2026-12-10T15:29:16+00:00",
-      "lastAttemptAt": "2026-12-10T15:29:16+00:00",
+      "checkedAt": "2026-12-13T14:33:35+00:00",
+      "lastAttemptAt": "2026-12-13T14:33:35+00:00",
       "status": "ok",
       "candidates": 0
     },
     "atv": {
-      "checkedAt": "2026-12-11T16:34:21+00:00",
-      "lastAttemptAt": "2026-12-11T16:34:21+00:00",
+      "checkedAt": "2026-12-13T14:33:33+00:00",
+      "lastAttemptAt": "2026-12-13T14:33:33+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "mbs": {
-      "checkedAt": "2026-12-11T16:34:22+00:00",
-      "lastAttemptAt": "2026-12-11T16:34:22+00:00",
+      "checkedAt": "2026-12-13T14:33:35+00:00",
+      "lastAttemptAt": "2026-12-13T14:33:35+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "sakuranbo": {
       "checkedAt": "2026-12-12T15:41:46+00:00",
@@ -38,10 +38,10 @@
       "candidates": 0
     },
     "fnn": {
-      "checkedAt": "2026-12-10T15:29:14+00:00",
-      "lastAttemptAt": "2026-12-10T15:29:14+00:00",
+      "checkedAt": "2026-12-13T14:33:30+00:00",
+      "lastAttemptAt": "2026-12-13T14:33:30+00:00",
       "status": "ok",
-      "candidates": 2
+      "candidates": 0
     },
     "itv": {
       "checkedAt": "2026-12-11T16:34:24+00:00",
@@ -74,8 +74,8 @@
       "candidates": 2
     },
     "mro": {
-      "checkedAt": "2026-12-10T15:29:13+00:00",
-      "lastAttemptAt": "2026-12-10T15:29:13+00:00",
+      "checkedAt": "2026-12-13T14:33:31+00:00",
+      "lastAttemptAt": "2026-12-13T14:33:31+00:00",
       "status": "ok",
       "candidates": 0
     }
@@ -656,13 +656,9 @@
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-12T15:42:01+00:00",
-    "articleAttempts": 6,
-    "sourceItems": 1,
-    "errors": [
-      "sakuranbo: HTTPError",
-      "fnn: HTTPError",
-      "htb: HTTPError"
-    ]
+    "checkedAt": "2026-12-13T14:33:35+00:00",
+    "articleAttempts": 0,
+    "sourceItems": 0,
+    "errors": []
   }
 }
