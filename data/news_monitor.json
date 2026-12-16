@@ -14,20 +14,20 @@
       "candidates": 0
     },
     "hbc": {
-      "checkedAt": "2026-12-13T14:33:35+00:00",
-      "lastAttemptAt": "2026-12-13T14:33:35+00:00",
+      "checkedAt": "2026-12-16T12:34:40+00:00",
+      "lastAttemptAt": "2026-12-16T12:34:40+00:00",
       "status": "ok",
       "candidates": 0
     },
     "atv": {
-      "checkedAt": "2026-12-13T14:33:33+00:00",
-      "lastAttemptAt": "2026-12-13T14:33:33+00:00",
+      "checkedAt": "2026-12-16T12:34:38+00:00",
+      "lastAttemptAt": "2026-12-16T12:34:38+00:00",
       "status": "ok",
       "candidates": 0
     },
     "mbs": {
-      "checkedAt": "2026-12-13T14:33:35+00:00",
-      "lastAttemptAt": "2026-12-13T14:33:35+00:00",
+      "checkedAt": "2026-12-16T12:34:41+00:00",
+      "lastAttemptAt": "2026-12-16T12:34:41+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -44,8 +44,8 @@
       "candidates": 0
     },
     "itv": {
-      "checkedAt": "2026-12-14T15:50:36+00:00",
-      "lastAttemptAt": "2026-12-14T15:50:36+00:00",
+      "checkedAt": "2026-12-16T12:34:43+00:00",
+      "lastAttemptAt": "2026-12-16T12:34:43+00:00",
       "status": "ok",
       "candidates": 1
     },
@@ -56,8 +56,8 @@
       "candidates": 0
     },
     "sbc": {
-      "checkedAt": "2026-12-14T15:50:36+00:00",
-      "lastAttemptAt": "2026-12-14T15:50:36+00:00",
+      "checkedAt": "2026-12-16T12:34:44+00:00",
+      "lastAttemptAt": "2026-12-16T12:34:44+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -653,16 +653,25 @@
       "status": "multiple_foods_need_review",
       "foodIds": [],
       "retryAfter": "2026-12-16"
+    },
+    "news-bd542fb7c5cba9da": {
+      "id": "news-bd542fb7c5cba9da",
+      "url": "https://newsdig.tbs.co.jp/articles/itv/3153118",
+      "title": "「モノレールに衝突し意識不明」ミカン収穫作業中の男性が畑沿いの路上で倒れ死亡 愛媛・八幡浜市",
+      "publisher": "あいテレビ",
+      "lastAttemptAt": "2026-12-16T12:34:44+00:00",
+      "publishedAt": "2026-12-12",
+      "fingerprint": "b4ce9a208e5ce68f1ec42baed8402056fb5d09e817de1c0c1968f056cd4db06b",
+      "lastCheckedAt": "2026-12-16T12:34:48+00:00",
+      "status": "current_context_missing",
+      "foodIds": [],
+      "retryAfter": "2026-12-19"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-15T20:27:31+00:00",
-    "articleAttempts": 4,
+    "checkedAt": "2026-12-16T12:34:48+00:00",
+    "articleAttempts": 1,
     "sourceItems": 0,
-    "errors": [
-      "sakuranbo: HTTPError",
-      "htb: HTTPError",
-      "fnn: HTTPError"
-    ]
+    "errors": []
   }
 }
