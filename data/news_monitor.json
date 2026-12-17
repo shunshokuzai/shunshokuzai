@@ -2,16 +2,16 @@
   "version": 1,
   "sources": {
     "ncc": {
-      "checkedAt": "2026-12-15T20:27:23+00:00",
-      "lastAttemptAt": "2026-12-15T20:27:23+00:00",
+      "checkedAt": "2026-12-17T07:25:36+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:36+00:00",
       "status": "ok",
       "candidates": 0
     },
     "htb": {
-      "checkedAt": "2026-12-14T15:50:38+00:00",
-      "lastAttemptAt": "2026-12-14T15:50:38+00:00",
+      "checkedAt": "2026-12-17T07:25:29+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:29+00:00",
       "status": "ok",
-      "candidates": 0
+      "candidates": 1
     },
     "hbc": {
       "checkedAt": "2026-12-16T12:34:40+00:00",
@@ -32,8 +32,8 @@
       "candidates": 0
     },
     "sakuranbo": {
-      "checkedAt": "2026-12-15T20:27:20+00:00",
-      "lastAttemptAt": "2026-12-15T20:27:20+00:00",
+      "checkedAt": "2026-12-17T07:25:32+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:32+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -50,8 +50,8 @@
       "candidates": 1
     },
     "tys": {
-      "checkedAt": "2026-12-14T15:50:41+00:00",
-      "lastAttemptAt": "2026-12-14T15:50:41+00:00",
+      "checkedAt": "2026-12-17T07:25:33+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:33+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -62,10 +62,10 @@
       "candidates": 0
     },
     "kutv": {
-      "checkedAt": "2026-12-14T15:50:40+00:00",
-      "lastAttemptAt": "2026-12-14T15:50:40+00:00",
+      "checkedAt": "2026-12-17T07:25:31+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:31+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "uty": {
       "checkedAt": "2026-12-15T20:27:23+00:00",
@@ -134,17 +134,17 @@
       "url": "https://www.fnn.jp/articles/-/1147542",
       "title": "11月なのに半袖 都心など季節外れの「夏日」も週末は“立冬寒波” 北日本は“冬の嵐” 長雨でシャインマスカット生育遅れも「甘い」",
       "publisher": "FNNプライムオンライン（各局の取材）",
-      "lastAttemptAt": "2026-12-15T20:27:27+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:37+00:00",
       "reviewedFingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
       "publishedAt": "2026-11-06",
       "fingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
-      "lastCheckedAt": "2026-12-15T20:27:28+00:00",
+      "lastCheckedAt": "2026-12-17T07:25:38+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-065",
         "f-071"
       ],
-      "retryAfter": "2026-12-17",
+      "retryAfter": "2026-12-18",
       "error": "HTTPError"
     },
     "news-fd2223cbe1cf829e": {
@@ -152,16 +152,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-15T20:27:27+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:36+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-15T20:27:27+00:00",
+      "lastCheckedAt": "2026-12-17T07:25:37+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-17",
+      "retryAfter": "2026-12-18",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -200,11 +200,11 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-15T20:27:26+00:00",
-      "lastCheckedAt": "2026-12-15T20:27:27+00:00",
+      "lastAttemptAt": "2026-12-17T07:25:37+00:00",
+      "lastCheckedAt": "2026-12-17T07:25:37+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-17"
+      "retryAfter": "2026-12-18"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -666,12 +666,29 @@
       "status": "current_context_missing",
       "foodIds": [],
       "retryAfter": "2026-12-19"
+    },
+    "news-4232039ed822589a": {
+      "id": "news-4232039ed822589a",
+      "url": "https://www.htb.co.jp/news/archives_40967.html",
+      "title": "秋サケ壊滅的不漁「将来的にはサケを知らない人が...」“50年ぶりの不漁”の去年の6割に満たず...募る危機感",
+      "publisher": "HTB北海道ニュース",
+      "lastAttemptAt": "2026-12-17T07:25:38+00:00",
+      "publishedAt": "2026-12-17",
+      "fingerprint": "0f8a0c6cce80fd71fe53896e18afa7b22d916a36751a7747bc52d59e392e5fdd",
+      "lastCheckedAt": "2026-12-17T07:25:39+00:00",
+      "status": "multiple_foods_need_review",
+      "foodIds": [],
+      "retryAfter": "2026-12-20"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-16T12:34:48+00:00",
-    "articleAttempts": 1,
+    "checkedAt": "2026-12-17T07:25:39+00:00",
+    "articleAttempts": 4,
     "sourceItems": 0,
-    "errors": []
+    "errors": [
+      "htb: HTTPError",
+      "sakuranbo: HTTPError",
+      "fnn: HTTPError"
+    ]
   }
 }
