@@ -8,8 +8,8 @@
       "candidates": 0
     },
     "htb": {
-      "checkedAt": "2026-12-17T07:25:29+00:00",
-      "lastAttemptAt": "2026-12-17T07:25:29+00:00",
+      "checkedAt": "2026-12-19T06:29:51+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:51+00:00",
       "status": "ok",
       "candidates": 1
     },
@@ -26,8 +26,8 @@
       "candidates": 0
     },
     "mbs": {
-      "checkedAt": "2026-12-16T12:34:41+00:00",
-      "lastAttemptAt": "2026-12-16T12:34:41+00:00",
+      "checkedAt": "2026-12-19T06:29:48+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:48+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -44,10 +44,10 @@
       "candidates": 0
     },
     "itv": {
-      "checkedAt": "2026-12-16T12:34:43+00:00",
-      "lastAttemptAt": "2026-12-16T12:34:43+00:00",
+      "checkedAt": "2026-12-19T06:29:49+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:49+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "tys": {
       "checkedAt": "2026-12-17T07:25:33+00:00",
@@ -56,16 +56,16 @@
       "candidates": 0
     },
     "sbc": {
-      "checkedAt": "2026-12-16T12:34:44+00:00",
-      "lastAttemptAt": "2026-12-16T12:34:44+00:00",
+      "checkedAt": "2026-12-19T06:29:51+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:51+00:00",
       "status": "ok",
       "candidates": 0
     },
     "kutv": {
-      "checkedAt": "2026-12-17T07:25:31+00:00",
-      "lastAttemptAt": "2026-12-17T07:25:31+00:00",
+      "checkedAt": "2026-12-19T06:29:52+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:52+00:00",
       "status": "ok",
-      "candidates": 0
+      "candidates": 1
     },
     "uty": {
       "checkedAt": "2026-12-18T06:47:06+00:00",
@@ -134,17 +134,17 @@
       "url": "https://www.fnn.jp/articles/-/1147542",
       "title": "11月なのに半袖 都心など季節外れの「夏日」も週末は“立冬寒波” 北日本は“冬の嵐” 長雨でシャインマスカット生育遅れも「甘い」",
       "publisher": "FNNプライムオンライン（各局の取材）",
-      "lastAttemptAt": "2026-12-17T07:25:37+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:53+00:00",
       "reviewedFingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
       "publishedAt": "2026-11-06",
       "fingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
-      "lastCheckedAt": "2026-12-17T07:25:38+00:00",
+      "lastCheckedAt": "2026-12-19T06:29:53+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-065",
         "f-071"
       ],
-      "retryAfter": "2026-12-18",
+      "retryAfter": "2026-12-20",
       "error": "HTTPError"
     },
     "news-fd2223cbe1cf829e": {
@@ -152,16 +152,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-18T06:47:25+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:53+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-18T06:47:26+00:00",
+      "lastCheckedAt": "2026-12-19T06:29:54+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-19",
+      "retryAfter": "2026-12-20",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -200,11 +200,11 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-17T07:25:37+00:00",
-      "lastCheckedAt": "2026-12-17T07:25:37+00:00",
+      "lastAttemptAt": "2026-12-19T06:29:52+00:00",
+      "lastCheckedAt": "2026-12-19T06:29:53+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-18"
+      "retryAfter": "2026-12-20"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -679,14 +679,28 @@
       "status": "multiple_foods_need_review",
       "foodIds": [],
       "retryAfter": "2026-12-20"
+    },
+    "news-6ccc8751280be1b2": {
+      "id": "news-6ccc8751280be1b2",
+      "url": "https://newsdig.tbs.co.jp/articles/kutv/1722381",
+      "title": "10 「高知県、頑張らないかんね」日本一奪還へ 一本釣りカツオ漁船の第一陣が出港",
+      "publisher": "テレビ高知",
+      "lastAttemptAt": "2026-12-19T06:29:54+00:00",
+      "lastCheckedAt": "2026-12-19T06:29:56+00:00",
+      "status": "unavailable",
+      "error": "publication_date_unconfirmed_or_old",
+      "retryAfter": "2026-12-20"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-18T06:47:26+00:00",
-    "articleAttempts": 6,
-    "sourceItems": 4,
+    "checkedAt": "2026-12-19T06:29:56+00:00",
+    "articleAttempts": 4,
+    "sourceItems": 0,
     "errors": [
-      "htb: HTTPError"
+      "sakuranbo: HTTPError",
+      "fnn: HTTPError",
+      "htb: HTTPError",
+      "kutv: publication_date_unconfirmed_or_old"
     ]
   }
 }
