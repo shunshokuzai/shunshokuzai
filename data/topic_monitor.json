@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "kochi-agriculture": {
-      "checkedAt": "2026-12-23T07:23:24+00:00",
+      "checkedAt": "2026-12-24T07:30:59+00:00",
       "status": "ok",
       "url": "https://www.nogyo.tosa.pref.kochi.lg.jp/",
       "candidateCount": 1,
@@ -18,7 +18,7 @@
       ]
     },
     "kochi-fruit": {
-      "checkedAt": "2026-12-23T07:23:23+00:00",
+      "checkedAt": "2026-12-24T07:31:00+00:00",
       "status": "ok",
       "url": "https://www.nogyo.tosa.pref.kochi.lg.jp/info/list.php?mode=new&sid=2013",
       "candidateCount": 7,
@@ -82,7 +82,7 @@
       ]
     },
     "ja-kumamoto": {
-      "checkedAt": "2026-12-23T07:23:24+00:00",
+      "checkedAt": "2026-12-24T07:31:02+00:00",
       "status": "ok",
       "url": "https://www.ja-kumamoto.or.jp/agriculture/community/",
       "candidateCount": 68,
@@ -634,7 +634,7 @@
       ]
     },
     "ja-kumamoto-news": {
-      "checkedAt": "2026-12-23T07:23:25+00:00",
+      "checkedAt": "2026-12-24T07:31:01+00:00",
       "status": "ok",
       "url": "https://www.ja-kumamoto.or.jp/topics/",
       "candidateCount": 27,
@@ -858,7 +858,7 @@
       ]
     },
     "hokkaido-fisheries": {
-      "checkedAt": "2026-12-23T07:23:26+00:00",
+      "checkedAt": "2026-12-24T07:31:02+00:00",
       "status": "ok",
       "url": "https://www.hro.or.jp/fisheries/news/archives/page/1.html",
       "candidateCount": 5,
@@ -904,7 +904,7 @@
       ]
     },
     "fra-resources": {
-      "checkedAt": "2026-12-23T07:23:26+00:00",
+      "checkedAt": "2026-12-24T07:31:03+00:00",
       "status": "ok",
       "url": "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/index.html",
       "candidateCount": 8,
@@ -976,7 +976,7 @@
       ]
     },
     "iwate-fisheries": {
-      "checkedAt": "2026-12-23T07:23:26+00:00",
+      "checkedAt": "2026-12-24T07:31:05+00:00",
       "status": "ok",
       "url": "https://www2.suigi.pref.iwate.jp/research",
       "candidateCount": 22,
@@ -1138,7 +1138,7 @@
       ]
     },
     "jafic-forecasts": {
-      "checkedAt": "2026-12-23T07:23:27+00:00",
+      "checkedAt": "2026-12-24T07:31:04+00:00",
       "status": "ok",
       "url": "https://www.jafic.or.jp/information/",
       "candidateCount": 2,
@@ -1162,7 +1162,7 @@
       ]
     },
     "nagano-fruit": {
-      "checkedAt": "2026-12-23T07:23:27+00:00",
+      "checkedAt": "2026-12-24T07:31:06+00:00",
       "status": "ok",
       "url": "https://www.pref.nagano.lg.jp/kajushiken/chosa/teirei/index.html",
       "candidateCount": 2,
@@ -1192,7 +1192,7 @@
       ]
     },
     "yamanashi-fruit": {
-      "checkedAt": "2026-12-23T07:23:28+00:00",
+      "checkedAt": "2026-12-24T07:31:10+00:00",
       "status": "ok",
       "url": "https://www.pref.yamanashi.jp/kajushiken/kajyuseiiku.html",
       "candidateCount": 1,
@@ -1214,7 +1214,7 @@
       ]
     },
     "wakayama-citrus": {
-      "checkedAt": "2026-12-23T07:23:30+00:00",
+      "checkedAt": "2026-12-24T07:31:08+00:00",
       "status": "ok",
       "url": "https://www.pref.wakayama.lg.jp/prefg/070100/070109/gaiyou/002/gaikyo/gaikyo.html",
       "candidateCount": 1,
@@ -1231,25 +1231,36 @@
       ]
     },
     "fukushima-agriculture": {
-      "checkedAt": "2026-12-23T07:23:30+00:00",
+      "checkedAt": "2026-12-24T07:31:09+00:00",
       "status": "ok",
       "url": "https://www.pref.fukushima.lg.jp/sec/36021a/nogyo-nousin-gijyutu03.html",
       "candidateCount": 0,
       "links": []
     },
     "ehime-agriculture": {
-      "checkedAt": "2026-12-23T07:23:31+00:00",
+      "checkedAt": "2026-12-24T07:31:24+00:00",
       "status": "ok",
       "url": "https://www.pref.ehime.jp/page/11505.html",
       "candidateCount": 0,
       "links": []
     },
     "alic-regions": {
-      "checkedAt": "2026-12-23T07:23:29+00:00",
+      "checkedAt": "2026-12-24T07:31:06+00:00",
       "status": "ok",
       "url": "https://vegetan.alic.go.jp/trend/y2026.html",
       "candidateCount": 115,
       "links": [
+        {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s09/p44.html",
+          "title": "長ねぎ・大分県の生育調査",
+          "foodIds": [
+            "v-028"
+          ],
+          "sourceId": "alic-regions",
+          "region": "大分",
+          "sourceUpdatedAt": "2026-12-24",
+          "fiscalYear": 2026
+        },
         {
           "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p27.html",
           "title": "キャベツ・大阪府の生育調査",
@@ -1295,17 +1306,6 @@
           "fiscalYear": 2026
         },
         {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p36.html",
-          "title": "だいこん・徳島県の生育調査",
-          "foodIds": [
-            "v-003"
-          ],
-          "sourceId": "alic-regions",
-          "region": "徳島",
-          "sourceUpdatedAt": "2026-12-22",
-          "fiscalYear": 2026
-        },
-        {
           "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p30.html",
           "title": "キャベツ・和歌山県の生育調査",
           "foodIds": [
@@ -1313,6 +1313,17 @@
           ],
           "sourceId": "alic-regions",
           "region": "和歌山",
+          "sourceUpdatedAt": "2026-12-22",
+          "fiscalYear": 2026
+        },
+        {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p36.html",
+          "title": "だいこん・徳島県の生育調査",
+          "foodIds": [
+            "v-003"
+          ],
+          "sourceId": "alic-regions",
+          "region": "徳島",
           "sourceUpdatedAt": "2026-12-22",
           "fiscalYear": 2026
         },
@@ -1372,28 +1383,6 @@
           "fiscalYear": 2026
         },
         {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p30.html",
-          "title": "だいこん・和歌山県の生育調査",
-          "foodIds": [
-            "v-003"
-          ],
-          "sourceId": "alic-regions",
-          "region": "和歌山",
-          "sourceUpdatedAt": "2026-12-21",
-          "fiscalYear": 2026
-        },
-        {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p40.html",
-          "title": "だいこん・福岡県の生育調査",
-          "foodIds": [
-            "v-003"
-          ],
-          "sourceId": "alic-regions",
-          "region": "福岡",
-          "sourceUpdatedAt": "2026-12-21",
-          "fiscalYear": 2026
-        },
-        {
           "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p23.html",
           "title": "キャベツ・愛知県の生育調査",
           "foodIds": [
@@ -1409,6 +1398,28 @@
           "title": "キャベツ・福岡県の生育調査",
           "foodIds": [
             "v-001"
+          ],
+          "sourceId": "alic-regions",
+          "region": "福岡",
+          "sourceUpdatedAt": "2026-12-21",
+          "fiscalYear": 2026
+        },
+        {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p30.html",
+          "title": "だいこん・和歌山県の生育調査",
+          "foodIds": [
+            "v-003"
+          ],
+          "sourceId": "alic-regions",
+          "region": "和歌山",
+          "sourceUpdatedAt": "2026-12-21",
+          "fiscalYear": 2026
+        },
+        {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p40.html",
+          "title": "だいこん・福岡県の生育調査",
+          "foodIds": [
+            "v-003"
           ],
           "sourceId": "alic-regions",
           "region": "福岡",
@@ -1493,6 +1504,17 @@
           "fiscalYear": 2026
         },
         {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p22.html",
+          "title": "キャベツ・静岡県の生育調査",
+          "foodIds": [
+            "v-001"
+          ],
+          "sourceId": "alic-regions",
+          "region": "静岡",
+          "sourceUpdatedAt": "2026-12-15",
+          "fiscalYear": 2026
+        },
+        {
           "url": "https://vegetan.alic.go.jp/trend/y2026/s04/p18.html",
           "title": "だいこん・福井県の生育調査",
           "foodIds": [
@@ -1508,17 +1530,6 @@
           "title": "たまねぎ・静岡県の生育調査",
           "foodIds": [
             "v-027"
-          ],
-          "sourceId": "alic-regions",
-          "region": "静岡",
-          "sourceUpdatedAt": "2026-12-15",
-          "fiscalYear": 2026
-        },
-        {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p22.html",
-          "title": "キャベツ・静岡県の生育調査",
-          "foodIds": [
-            "v-001"
           ],
           "sourceId": "alic-regions",
           "region": "静岡",
@@ -1603,17 +1614,6 @@
           "fiscalYear": 2026
         },
         {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s08/p23.html",
-          "title": "にんじん・愛知県の生育調査",
-          "foodIds": [
-            "v-004"
-          ],
-          "sourceId": "alic-regions",
-          "region": "愛知",
-          "sourceUpdatedAt": "2026-12-08",
-          "fiscalYear": 2026
-        },
-        {
           "url": "https://vegetan.alic.go.jp/trend/y2026/s06/p47.html",
           "title": "トマト・沖縄県の生育調査",
           "foodIds": [
@@ -1621,6 +1621,17 @@
           ],
           "sourceId": "alic-regions",
           "region": "沖縄",
+          "sourceUpdatedAt": "2026-12-08",
+          "fiscalYear": 2026
+        },
+        {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s08/p23.html",
+          "title": "にんじん・愛知県の生育調査",
+          "foodIds": [
+            "v-004"
+          ],
+          "sourceId": "alic-regions",
+          "region": "愛知",
           "sourceUpdatedAt": "2026-12-08",
           "fiscalYear": 2026
         },
@@ -1790,17 +1801,6 @@
           "fiscalYear": 2026
         },
         {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s07/p23.html",
-          "title": "なす・愛知県の生育調査",
-          "foodIds": [
-            "v-013"
-          ],
-          "sourceId": "alic-regions",
-          "region": "愛知",
-          "sourceUpdatedAt": "2026-11-19",
-          "fiscalYear": 2026
-        },
-        {
           "url": "https://vegetan.alic.go.jp/trend/y2026/s06/p43.html",
           "title": "トマト・熊本県の生育調査",
           "foodIds": [
@@ -1819,6 +1819,17 @@
           ],
           "sourceId": "alic-regions",
           "region": "大分",
+          "sourceUpdatedAt": "2026-11-19",
+          "fiscalYear": 2026
+        },
+        {
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s07/p23.html",
+          "title": "なす・愛知県の生育調査",
+          "foodIds": [
+            "v-013"
+          ],
+          "sourceId": "alic-regions",
+          "region": "愛知",
           "sourceUpdatedAt": "2026-11-19",
           "fiscalYear": 2026
         },
@@ -1984,17 +1995,6 @@
           ],
           "sourceId": "alic-regions",
           "region": "沖縄",
-          "sourceUpdatedAt": "2026-11-02",
-          "fiscalYear": 2026
-        },
-        {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s09/p44.html",
-          "title": "長ねぎ・大分県の生育調査",
-          "foodIds": [
-            "v-028"
-          ],
-          "sourceId": "alic-regions",
-          "region": "大分",
           "sourceUpdatedAt": "2026-11-02",
           "fiscalYear": 2026
         },
@@ -2252,10 +2252,10 @@
           "fiscalYear": 2026
         },
         {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s05/p01.html",
-          "title": "たまねぎ・北海道の生育調査",
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p01.html",
+          "title": "キャベツ・北海道の生育調査",
           "foodIds": [
-            "v-027"
+            "v-001"
           ],
           "sourceId": "alic-regions",
           "region": "北海道",
@@ -2263,10 +2263,10 @@
           "fiscalYear": 2026
         },
         {
-          "url": "https://vegetan.alic.go.jp/trend/y2026/s01/p01.html",
-          "title": "キャベツ・北海道の生育調査",
+          "url": "https://vegetan.alic.go.jp/trend/y2026/s05/p01.html",
+          "title": "たまねぎ・北海道の生育調査",
           "foodIds": [
-            "v-001"
+            "v-027"
           ],
           "sourceId": "alic-regions",
           "region": "北海道",
@@ -2518,21 +2518,21 @@
       ]
     },
     "chiba-agriculture": {
-      "checkedAt": "2026-12-23T07:23:31+00:00",
+      "checkedAt": "2026-12-24T07:31:13+00:00",
       "status": "ok",
       "url": "https://www.pref.chiba.lg.jp/seisan/shinchaku.html",
       "candidateCount": 0,
       "links": []
     },
     "ibaraki-fruit": {
-      "checkedAt": "2026-12-23T07:23:32+00:00",
+      "checkedAt": "2026-12-24T07:31:13+00:00",
       "status": "ok",
       "url": "https://www.pref.ibaraki.jp/nourinsuisan/hokunourin/miyanofu/keiei/real-time/kajyu.html",
       "candidateCount": 0,
       "links": []
     },
     "gunma-agriculture": {
-      "checkedAt": "2026-12-23T07:23:32+00:00",
+      "checkedAt": "2026-12-24T07:31:14+00:00",
       "status": "ok",
       "url": "https://www.pref.gunma.jp/site/houdou/",
       "candidateCount": 0,
@@ -2577,13 +2577,13 @@
       }
     },
     "https://www.ja-kumamoto.or.jp/wp/news/janews/2026/09/43145": {
-      "lastCheckedAt": "2026-12-17T07:25:22+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:28+00:00",
       "status": "source_text_found",
-      "fingerprint": "a59e6fd9da270fd32fb8373b43ca83dc70aea8e34a34e399c0e96e0c84aa9713",
+      "fingerprint": "1a9b1416aa0bb973e44ea8a3ce6a4a4d16b0a55f7dc0b95daee8aa7991065824",
       "foodIds": [
         "f-069"
       ],
-      "retryAfter": "2026-12-20",
+      "retryAfter": "2026-12-27",
       "parserVersion": 5,
       "recordYear": 2026,
       "summaryRequirements": {
@@ -2932,7 +2932,7 @@
     },
     "https://www.nogyo.tosa.pref.kochi.lg.jp/info/dtl.php?ID=5791": {
       "parserVersion": 5,
-      "lastCheckedAt": "2026-12-15T20:27:16+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:33+00:00",
       "status": "source_text_found",
       "fingerprint": "f736cac782fa3f11c51f04c0359f3697a0a6b4547d06c1bcd472c6b0075a9c5c",
       "foodIds": [
@@ -2946,7 +2946,7 @@
           "requireAi": false
         }
       },
-      "retryAfter": "2026-12-19"
+      "retryAfter": "2026-12-27"
     },
     "https://www.nogyo.tosa.pref.kochi.lg.jp/info/dtl.php?ID=5793": {
       "parserVersion": 5,
@@ -3418,7 +3418,7 @@
     },
     "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20260731_surume-pac-1st.html": {
       "parserVersion": 5,
-      "lastCheckedAt": "2026-12-15T20:27:16+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:32+00:00",
       "status": "source_text_found",
       "fingerprint": "e805c6f1c1c15ec008f395bab636f8ba685db0227d021a26c1706b4f72c3c4ef",
       "foodIds": [
@@ -3432,7 +3432,7 @@
           "requireAi": false
         }
       },
-      "retryAfter": "2026-12-19"
+      "retryAfter": "2026-12-27"
     },
     "https://www.fra.go.jp/home/kenkyushokai/press/pr2026/fri_20260930_surume-pac-2nd.html": {
       "parserVersion": 5,
@@ -3794,9 +3794,9 @@
     },
     "https://www.ja-kumamoto.or.jp/wp/news/janews/2026/05/41815": {
       "parserVersion": 5,
-      "lastCheckedAt": "2026-11-18T02:26:14+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:27+00:00",
       "status": "source_text_found",
-      "fingerprint": "ea862d54f0fd95fdbb7f0eea718a90dc20e8583f729c906ac47297ab8d8c523a",
+      "fingerprint": "17a1539c6010ca2ecce43c758cac33a3b4bd98254c06e81eb1ddb1fd735c373d",
       "foodIds": [
         "v-013"
       ],
@@ -3808,7 +3808,7 @@
           "requireAi": true
         }
       },
-      "retryAfter": "2026-11-21"
+      "retryAfter": "2026-12-27"
     },
     "https://www.ja-kumamoto.or.jp/wp/news/janews/2026/06/41892": {
       "parserVersion": 5,
@@ -4390,7 +4390,7 @@
     },
     "https://www.pref.wakayama.lg.jp/prefg/070100/070109/gaiyou/002/gaikyo/gaikyo.html": {
       "parserVersion": 5,
-      "lastCheckedAt": "2026-12-21T07:23:47+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:31+00:00",
       "status": "source_text_found",
       "fingerprint": "7bcb73e0c1e09c0814f3652a92a88e1e1e244f4f2423e0e19e558548b76bcc65",
       "foodIds": [
@@ -4404,16 +4404,16 @@
           "requireAi": false
         }
       },
-      "retryAfter": "2026-12-24"
+      "retryAfter": "2026-12-27"
     },
     "https://www.pref.nagano.lg.jp/kajushiken/chosa/teirei/documents/20260923jyukudo.pdf": {
       "parserVersion": 5,
-      "lastCheckedAt": "2026-12-21T07:23:45+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:29+00:00",
       "status": "source_text_found",
       "fingerprint": "33373a1e98f93cc1d5f09c4b6738582017cbdd7e09467cc6072e3d9e6222a1e2",
       "foodIds": [
-        "f-064",
         "f-065",
+        "f-064",
         "f-066"
       ],
       "recordYear": 2026,
@@ -4434,7 +4434,7 @@
           "requireAi": false
         }
       },
-      "retryAfter": "2026-12-24"
+      "retryAfter": "2026-12-27"
     },
     "https://vegetan.alic.go.jp/trend/y2026/s01/p23.html": {
       "parserVersion": 4,
@@ -5680,7 +5680,7 @@
     },
     "https://www2.suigi.pref.iwate.jp/research/20261201fishery_info": {
       "parserVersion": 5,
-      "lastCheckedAt": "2026-12-02T22:51:31+00:00",
+      "lastCheckedAt": "2026-12-24T07:31:32+00:00",
       "status": "current_publication_date_unconfirmed",
       "fingerprint": "41e4d7af236b56ffe2b2453647b3b3214d5b8572746471b0f37f063ca04502d8",
       "foodIds": [
@@ -5688,7 +5688,7 @@
       ],
       "recordYear": 2026,
       "summaryRequirements": {},
-      "retryAfter": "2026-12-10"
+      "retryAfter": "2026-12-31"
     },
     "https://www.ja-kumamoto.or.jp/wp/news/janews/2026/11/43715": {
       "parserVersion": 5,
@@ -6163,13 +6163,31 @@
         }
       },
       "retryAfter": "2026-12-26"
+    },
+    "https://vegetan.alic.go.jp/trend/y2026/s06/p07.html": {
+      "parserVersion": 5,
+      "lastCheckedAt": "2026-12-24T07:31:25+00:00",
+      "status": "source_text_found",
+      "fingerprint": "bef896c698c6c0e001c880953c2d4db9d17e950856e2601aca7b875e48e69114",
+      "foodIds": [
+        "v-010"
+      ],
+      "recordYear": 2026,
+      "summaryRequirements": {
+        "regional-alic-regions-5a1fb4a02910-v-010": {
+          "foodId": "v-010",
+          "fingerprint": "69688160299b6b43694707f3517245d4dfea8f20d728e52e62cc2f647e5d6492",
+          "requireAi": false
+        }
+      },
+      "retryAfter": "2026-12-27"
     }
   },
   "foods": {
     "v-001": {
       "foodId": "v-001",
       "name": "キャベツ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6178,11 +6196,11 @@
         "chiba-agriculture",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "chiba-agriculture",
         "gunma-agriculture"
@@ -6197,18 +6215,18 @@
     "v-002": {
       "foodId": "v-002",
       "name": "はくさい",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news",
         "alic-regions"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions"
       ],
       "candidateCount": 8,
@@ -6221,7 +6239,7 @@
     "v-003": {
       "foodId": "v-003",
       "name": "だいこん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6229,11 +6247,11 @@
         "alic-regions",
         "chiba-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "chiba-agriculture"
       ],
@@ -6247,7 +6265,7 @@
     "v-004": {
       "foodId": "v-004",
       "name": "にんじん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6255,11 +6273,11 @@
         "alic-regions",
         "chiba-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "chiba-agriculture"
       ],
@@ -6273,7 +6291,7 @@
     "v-005": {
       "foodId": "v-005",
       "name": "ほうれんそう",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6281,11 +6299,11 @@
         "alic-regions",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "gunma-agriculture"
       ],
@@ -6299,17 +6317,17 @@
     "v-006": {
       "foodId": "v-006",
       "name": "小松菜",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6318,18 +6336,18 @@
     "v-007": {
       "foodId": "v-007",
       "name": "ブロッコリー",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news",
         "alic-regions"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions"
       ],
       "candidateCount": 7,
@@ -6342,17 +6360,17 @@
     "v-008": {
       "foodId": "v-008",
       "name": "カリフラワー",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6361,7 +6379,7 @@
     "v-009": {
       "foodId": "v-009",
       "name": "レタス",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6370,11 +6388,11 @@
         "chiba-agriculture",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "chiba-agriculture",
         "gunma-agriculture"
@@ -6389,7 +6407,7 @@
     "v-010": {
       "foodId": "v-010",
       "name": "トマト",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6398,11 +6416,11 @@
         "fukushima-agriculture",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "fukushima-agriculture",
         "gunma-agriculture"
@@ -6410,24 +6428,24 @@
       "candidateCount": 18,
       "indexStatus": "ok",
       "coverage": "evidence_found",
-      "lastArticleCheckedAt": "2026-12-23T07:23:36+00:00",
+      "lastArticleCheckedAt": "2026-12-24T07:31:25+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-23T07:23:36+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:25+00:00"
     },
     "v-011": {
       "foodId": "v-011",
       "name": "ミニトマト",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 12,
       "indexStatus": "ok",
@@ -6439,7 +6457,7 @@
     "v-012": {
       "foodId": "v-012",
       "name": "きゅうり",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6448,18 +6466,18 @@
         "fukushima-agriculture",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "fukushima-agriculture",
         "gunma-agriculture"
       ],
       "candidateCount": 15,
       "indexStatus": "ok",
-      "coverage": "evidence_found",
+      "coverage": "source_pending",
       "lastArticleCheckedAt": "2026-12-23T07:23:33+00:00",
       "lastArticleResult": "source_text_found",
       "lastEvidenceFoundAt": "2026-12-23T07:23:33+00:00"
@@ -6467,7 +6485,7 @@
     "v-013": {
       "foodId": "v-013",
       "name": "なす",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6475,36 +6493,36 @@
         "alic-regions",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "gunma-agriculture"
       ],
       "candidateCount": 13,
       "indexStatus": "ok",
-      "coverage": "source_pending",
-      "lastArticleCheckedAt": "2026-12-20T06:36:46+00:00",
+      "coverage": "evidence_found",
+      "lastArticleCheckedAt": "2026-12-24T07:31:27+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-20T06:36:46+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:27+00:00"
     },
     "v-014": {
       "foodId": "v-014",
       "name": "ピーマン",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news",
         "alic-regions"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions"
       ],
       "candidateCount": 7,
@@ -6517,17 +6535,17 @@
     "v-015": {
       "foodId": "v-015",
       "name": "パプリカ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6536,17 +6554,17 @@
     "v-016": {
       "foodId": "v-016",
       "name": "とうもろこし",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6555,17 +6573,17 @@
     "v-017": {
       "foodId": "v-017",
       "name": "オクラ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -6577,17 +6595,17 @@
     "v-018": {
       "foodId": "v-018",
       "name": "ゴーヤ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6596,17 +6614,17 @@
     "v-019": {
       "foodId": "v-019",
       "name": "かぼちゃ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6615,18 +6633,18 @@
     "v-020": {
       "foodId": "v-020",
       "name": "さつまいも",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news",
         "chiba-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "chiba-agriculture"
       ],
       "candidateCount": 1,
@@ -6639,18 +6657,18 @@
     "v-021": {
       "foodId": "v-021",
       "name": "じゃがいも",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news",
         "alic-regions"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions"
       ],
       "candidateCount": 5,
@@ -6663,7 +6681,7 @@
     "v-022": {
       "foodId": "v-022",
       "name": "さといも",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6671,11 +6689,11 @@
         "alic-regions",
         "ehime-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "ehime-agriculture"
       ],
@@ -6689,17 +6707,17 @@
     "v-023": {
       "foodId": "v-023",
       "name": "ながいも",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6708,17 +6726,17 @@
     "v-024": {
       "foodId": "v-024",
       "name": "れんこん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 3,
       "indexStatus": "ok",
@@ -6730,17 +6748,17 @@
     "v-025": {
       "foodId": "v-025",
       "name": "ごぼう",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -6752,17 +6770,17 @@
     "v-026": {
       "foodId": "v-026",
       "name": "かぶ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6771,7 +6789,7 @@
     "v-027": {
       "foodId": "v-027",
       "name": "たまねぎ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6779,11 +6797,11 @@
         "alic-regions",
         "ehime-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "ehime-agriculture"
       ],
@@ -6797,7 +6815,7 @@
     "v-028": {
       "foodId": "v-028",
       "name": "長ねぎ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
@@ -6806,11 +6824,11 @@
         "chiba-agriculture",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "alic-regions",
         "chiba-agriculture",
         "gunma-agriculture"
@@ -6825,17 +6843,17 @@
     "v-029": {
       "foodId": "v-029",
       "name": "にら",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6844,17 +6862,17 @@
     "v-030": {
       "foodId": "v-030",
       "name": "しょうが",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
@@ -6866,17 +6884,17 @@
     "v-031": {
       "foodId": "v-031",
       "name": "みょうが",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6885,17 +6903,17 @@
     "v-032": {
       "foodId": "v-032",
       "name": "アスパラガス",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 3,
       "indexStatus": "ok",
@@ -6907,17 +6925,17 @@
     "v-033": {
       "foodId": "v-033",
       "name": "たけのこ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
@@ -6929,17 +6947,17 @@
     "v-034": {
       "foodId": "v-034",
       "name": "ふき",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6948,17 +6966,17 @@
     "v-035": {
       "foodId": "v-035",
       "name": "菜の花",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -6967,17 +6985,17 @@
     "v-036": {
       "foodId": "v-036",
       "name": "そらまめ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -6989,18 +7007,18 @@
     "v-037": {
       "foodId": "v-037",
       "name": "えだまめ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "gunma-agriculture"
       ],
       "candidateCount": 0,
@@ -7010,17 +7028,17 @@
     "v-038": {
       "foodId": "v-038",
       "name": "さやえんどう",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7029,17 +7047,17 @@
     "v-039": {
       "foodId": "v-039",
       "name": "いんげん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7048,17 +7066,17 @@
     "v-040": {
       "foodId": "v-040",
       "name": "しいたけ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7067,17 +7085,17 @@
     "v-041": {
       "foodId": "v-041",
       "name": "まいたけ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7086,17 +7104,17 @@
     "v-042": {
       "foodId": "v-042",
       "name": "しめじ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7105,17 +7123,17 @@
     "v-043": {
       "foodId": "v-043",
       "name": "えのきたけ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7124,17 +7142,17 @@
     "v-044": {
       "foodId": "v-044",
       "name": "春菊",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7143,17 +7161,17 @@
     "v-045": {
       "foodId": "v-045",
       "name": "水菜",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7162,17 +7180,17 @@
     "v-046": {
       "foodId": "v-046",
       "name": "セロリ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7181,17 +7199,17 @@
     "v-047": {
       "foodId": "v-047",
       "name": "チンゲンサイ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7200,17 +7218,17 @@
     "v-048": {
       "foodId": "v-048",
       "name": "ズッキーニ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7219,17 +7237,17 @@
     "v-049": {
       "foodId": "v-049",
       "name": "にんにく",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
@@ -7241,17 +7259,17 @@
     "v-050": {
       "foodId": "v-050",
       "name": "らっきょう",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7260,17 +7278,17 @@
     "v-051": {
       "foodId": "v-051",
       "name": "さやいんげん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7279,17 +7297,17 @@
     "v-052": {
       "foodId": "v-052",
       "name": "新しょうが",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7298,17 +7316,17 @@
     "v-053": {
       "foodId": "v-053",
       "name": "栗かぼちゃ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7317,7 +7335,7 @@
     "f-054": {
       "foodId": "f-054",
       "name": "りんご",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7327,12 +7345,12 @@
         "fukushima-agriculture",
         "ibaraki-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "nagano-fruit",
         "fukushima-agriculture",
         "ibaraki-fruit"
@@ -7344,7 +7362,7 @@
     "f-055": {
       "foodId": "f-055",
       "name": "みかん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7353,26 +7371,26 @@
         "wakayama-citrus",
         "ehime-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "wakayama-citrus",
         "ehime-agriculture"
       ],
       "candidateCount": 12,
       "indexStatus": "ok",
       "coverage": "evidence_found",
-      "lastArticleCheckedAt": "2026-12-23T07:23:37+00:00",
+      "lastArticleCheckedAt": "2026-12-24T07:31:33+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-23T07:23:37+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:33+00:00"
     },
     "f-056": {
       "foodId": "f-056",
       "name": "いよかん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7380,12 +7398,12 @@
         "ja-kumamoto-news",
         "ehime-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "ehime-agriculture"
       ],
       "candidateCount": 0,
@@ -7395,7 +7413,7 @@
     "f-057": {
       "foodId": "f-057",
       "name": "デコポン",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7403,12 +7421,12 @@
         "ja-kumamoto-news",
         "ehime-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "ehime-agriculture"
       ],
       "candidateCount": 0,
@@ -7418,19 +7436,19 @@
     "f-058": {
       "foodId": "f-058",
       "name": "はっさく",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7439,19 +7457,19 @@
     "f-059": {
       "foodId": "f-059",
       "name": "ゆず",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -7463,19 +7481,19 @@
     "f-060": {
       "foodId": "f-060",
       "name": "レモン",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
@@ -7487,19 +7505,19 @@
     "f-061": {
       "foodId": "f-061",
       "name": "すだち",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7508,19 +7526,19 @@
     "f-062": {
       "foodId": "f-062",
       "name": "かぼす",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7529,19 +7547,19 @@
     "f-063": {
       "foodId": "f-063",
       "name": "かき",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
@@ -7553,7 +7571,7 @@
     "f-064": {
       "foodId": "f-064",
       "name": "ぶどう",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7564,28 +7582,28 @@
         "fukushima-agriculture",
         "ibaraki-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "nagano-fruit",
-        "yamanashi-fruit",
         "fukushima-agriculture",
+        "yamanashi-fruit",
         "ibaraki-fruit"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
-      "coverage": "source_pending",
-      "lastArticleCheckedAt": "2026-12-21T07:23:45+00:00",
+      "coverage": "evidence_found",
+      "lastArticleCheckedAt": "2026-12-24T07:31:29+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-21T07:23:45+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:29+00:00"
     },
     "f-065": {
       "foodId": "f-065",
       "name": "シャインマスカット",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7594,26 +7612,26 @@
         "nagano-fruit",
         "yamanashi-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "nagano-fruit",
         "yamanashi-fruit"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
-      "coverage": "source_pending",
-      "lastArticleCheckedAt": "2026-12-21T07:23:45+00:00",
+      "coverage": "evidence_found",
+      "lastArticleCheckedAt": "2026-12-24T07:31:29+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-21T07:23:45+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:29+00:00"
     },
     "f-066": {
       "foodId": "f-066",
       "name": "巨峰",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7622,26 +7640,26 @@
         "nagano-fruit",
         "yamanashi-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "nagano-fruit",
         "yamanashi-fruit"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
-      "coverage": "source_pending",
-      "lastArticleCheckedAt": "2026-12-21T07:23:45+00:00",
+      "coverage": "evidence_found",
+      "lastArticleCheckedAt": "2026-12-24T07:31:29+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-21T07:23:45+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:29+00:00"
     },
     "f-067": {
       "foodId": "f-067",
       "name": "なし",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7651,15 +7669,15 @@
         "ibaraki-fruit",
         "chiba-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "fukushima-agriculture",
-        "chiba-agriculture",
-        "ibaraki-fruit"
+        "ibaraki-fruit",
+        "chiba-agriculture"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
@@ -7671,19 +7689,19 @@
     "f-068": {
       "foodId": "f-068",
       "name": "洋なし",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7692,7 +7710,7 @@
     "f-069": {
       "foodId": "f-069",
       "name": "くり",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7701,38 +7719,38 @@
         "ehime-agriculture",
         "ibaraki-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
-        "ehime-agriculture",
-        "ibaraki-fruit"
+        "ja-kumamoto",
+        "ibaraki-fruit",
+        "ehime-agriculture"
       ],
       "candidateCount": 8,
       "indexStatus": "ok",
-      "coverage": "source_pending",
-      "lastArticleCheckedAt": "2026-12-17T07:25:24+00:00",
+      "coverage": "evidence_found",
+      "lastArticleCheckedAt": "2026-12-24T07:31:28+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-17T07:25:24+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:28+00:00"
     },
     "f-070": {
       "foodId": "f-070",
       "name": "いちじく",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -7744,7 +7762,7 @@
     "f-071": {
       "foodId": "f-071",
       "name": "キウイフルーツ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7752,12 +7770,12 @@
         "ja-kumamoto-news",
         "ehime-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "ehime-agriculture"
       ],
       "candidateCount": 2,
@@ -7770,7 +7788,7 @@
     "f-072": {
       "foodId": "f-072",
       "name": "いちご",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7778,12 +7796,12 @@
         "ja-kumamoto-news",
         "gunma-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "gunma-agriculture"
       ],
       "candidateCount": 0,
@@ -7796,7 +7814,7 @@
     "f-073": {
       "foodId": "f-073",
       "name": "もも",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7807,15 +7825,15 @@
         "fukushima-agriculture",
         "ibaraki-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "nagano-fruit",
-        "yamanashi-fruit",
         "fukushima-agriculture",
+        "yamanashi-fruit",
         "ibaraki-fruit"
       ],
       "candidateCount": 1,
@@ -7827,7 +7845,7 @@
     "f-074": {
       "foodId": "f-074",
       "name": "すもも",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7836,14 +7854,14 @@
         "yamanashi-fruit",
         "fukushima-agriculture"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
-        "yamanashi-fruit",
-        "fukushima-agriculture"
+        "ja-kumamoto",
+        "fukushima-agriculture",
+        "yamanashi-fruit"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
@@ -7855,7 +7873,7 @@
     "f-075": {
       "foodId": "f-075",
       "name": "さくらんぼ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
@@ -7863,12 +7881,12 @@
         "ja-kumamoto-news",
         "yamanashi-fruit"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
+        "kochi-fruit",
         "ja-kumamoto-news",
+        "ja-kumamoto",
         "yamanashi-fruit"
       ],
       "candidateCount": 1,
@@ -7880,19 +7898,19 @@
     "f-076": {
       "foodId": "f-076",
       "name": "あんず",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7901,19 +7919,19 @@
     "f-077": {
       "foodId": "f-077",
       "name": "びわ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -7925,19 +7943,19 @@
     "f-078": {
       "foodId": "f-078",
       "name": "うめ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -7946,19 +7964,19 @@
     "f-079": {
       "foodId": "f-079",
       "name": "すいか",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 6,
       "indexStatus": "ok",
@@ -7970,23 +7988,23 @@
     "f-080": {
       "foodId": "f-080",
       "name": "メロン",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 6,
       "indexStatus": "ok",
-      "coverage": "evidence_found",
+      "coverage": "source_pending",
       "lastArticleCheckedAt": "2026-12-23T07:23:35+00:00",
       "lastArticleResult": "source_text_found",
       "lastEvidenceFoundAt": "2026-12-23T07:23:35+00:00"
@@ -7994,19 +8012,19 @@
     "f-081": {
       "foodId": "f-081",
       "name": "ブルーベリー",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8015,19 +8033,19 @@
     "f-082": {
       "foodId": "f-082",
       "name": "ラズベリー",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8036,19 +8054,19 @@
     "f-083": {
       "foodId": "f-083",
       "name": "マンゴー",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8060,19 +8078,19 @@
     "f-084": {
       "foodId": "f-084",
       "name": "パイナップル",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8081,19 +8099,19 @@
     "f-085": {
       "foodId": "f-085",
       "name": "いちご（夏秋）",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8102,19 +8120,19 @@
     "f-086": {
       "foodId": "f-086",
       "name": "ぽんかん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8126,19 +8144,19 @@
     "f-087": {
       "foodId": "f-087",
       "name": "きんかん",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8147,19 +8165,19 @@
     "f-088": {
       "foodId": "f-088",
       "name": "グレープフルーツ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8168,19 +8186,19 @@
     "f-089": {
       "foodId": "f-089",
       "name": "日向夏",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8189,19 +8207,19 @@
     "f-090": {
       "foodId": "f-090",
       "name": "ざくろ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8210,19 +8228,19 @@
     "f-091": {
       "foodId": "f-091",
       "name": "ドラゴンフルーツ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8231,19 +8249,19 @@
     "f-092": {
       "foodId": "f-092",
       "name": "プルーン",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8252,19 +8270,19 @@
     "f-093": {
       "foodId": "f-093",
       "name": "柚香",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "kochi-fruit",
         "kochi-agriculture",
         "ja-kumamoto",
         "ja-kumamoto-news"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "kochi-fruit",
         "kochi-agriculture",
-        "ja-kumamoto",
-        "ja-kumamoto-news"
+        "kochi-fruit",
+        "ja-kumamoto-news",
+        "ja-kumamoto"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8273,43 +8291,43 @@
     "f-094": {
       "foodId": "f-094",
       "name": "サンマ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 9,
       "indexStatus": "ok",
       "coverage": "source_pending",
-      "lastArticleCheckedAt": "2026-12-23T07:23:39+00:00",
-      "lastArticleResult": "forecast_period_or_overview_missing",
+      "lastArticleCheckedAt": "2026-12-24T07:31:32+00:00",
+      "lastArticleResult": "current_publication_date_unconfirmed",
       "lastEvidenceFoundAt": "2026-11-28T02:26:45+00:00"
     },
     "f-095": {
       "foodId": "f-095",
       "name": "カツオ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8321,19 +8339,19 @@
     "f-096": {
       "foodId": "f-096",
       "name": "戻りガツオ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8342,19 +8360,19 @@
     "f-097": {
       "foodId": "f-097",
       "name": "サバ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
@@ -8365,19 +8383,19 @@
     "f-098": {
       "foodId": "f-098",
       "name": "アジ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8386,19 +8404,19 @@
     "f-099": {
       "foodId": "f-099",
       "name": "イワシ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
@@ -8410,19 +8428,19 @@
     "f-100": {
       "foodId": "f-100",
       "name": "サケ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 2,
       "indexStatus": "ok",
@@ -8433,19 +8451,19 @@
     "f-101": {
       "foodId": "f-101",
       "name": "ブリ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8457,19 +8475,19 @@
     "f-102": {
       "foodId": "f-102",
       "name": "マグロ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8478,19 +8496,19 @@
     "f-103": {
       "foodId": "f-103",
       "name": "マダイ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8499,19 +8517,19 @@
     "f-104": {
       "foodId": "f-104",
       "name": "ヒラメ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8520,19 +8538,19 @@
     "f-105": {
       "foodId": "f-105",
       "name": "カレイ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8541,19 +8559,19 @@
     "f-106": {
       "foodId": "f-106",
       "name": "タラ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8562,19 +8580,19 @@
     "f-107": {
       "foodId": "f-107",
       "name": "サワラ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8583,19 +8601,19 @@
     "f-108": {
       "foodId": "f-108",
       "name": "スズキ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8604,19 +8622,19 @@
     "f-109": {
       "foodId": "f-109",
       "name": "イサキ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8625,19 +8643,19 @@
     "f-110": {
       "foodId": "f-110",
       "name": "キンメダイ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8646,19 +8664,19 @@
     "f-111": {
       "foodId": "f-111",
       "name": "カンパチ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8667,19 +8685,19 @@
     "f-112": {
       "foodId": "f-112",
       "name": "ハモ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8688,19 +8706,19 @@
     "f-113": {
       "foodId": "f-113",
       "name": "シラス",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8709,19 +8727,19 @@
     "f-114": {
       "foodId": "f-114",
       "name": "ホッケ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8730,19 +8748,19 @@
     "f-115": {
       "foodId": "f-115",
       "name": "ニシン",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8753,19 +8771,19 @@
     "f-116": {
       "foodId": "f-116",
       "name": "ハタハタ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8774,19 +8792,19 @@
     "f-117": {
       "foodId": "f-117",
       "name": "アユ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8795,19 +8813,19 @@
     "f-118": {
       "foodId": "f-118",
       "name": "ウナギ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8818,19 +8836,19 @@
     "f-119": {
       "foodId": "f-119",
       "name": "アンコウ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8839,19 +8857,19 @@
     "f-120": {
       "foodId": "f-120",
       "name": "フグ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8860,19 +8878,19 @@
     "f-121": {
       "foodId": "f-121",
       "name": "カキ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8881,19 +8899,19 @@
     "f-122": {
       "foodId": "f-122",
       "name": "ホタテ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -8904,19 +8922,19 @@
     "f-123": {
       "foodId": "f-123",
       "name": "アサリ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8925,19 +8943,19 @@
     "f-124": {
       "foodId": "f-124",
       "name": "ハマグリ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8946,19 +8964,19 @@
     "f-125": {
       "foodId": "f-125",
       "name": "シジミ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8967,19 +8985,19 @@
     "f-126": {
       "foodId": "f-126",
       "name": "ズワイガニ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -8988,19 +9006,19 @@
     "f-127": {
       "foodId": "f-127",
       "name": "タラバガニ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9009,19 +9027,19 @@
     "f-128": {
       "foodId": "f-128",
       "name": "ワタリガニ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9030,19 +9048,19 @@
     "f-129": {
       "foodId": "f-129",
       "name": "クルマエビ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9051,19 +9069,19 @@
     "f-130": {
       "foodId": "f-130",
       "name": "甘エビ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 1,
       "indexStatus": "ok",
@@ -9074,19 +9092,19 @@
     "f-131": {
       "foodId": "f-131",
       "name": "桜エビ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9095,43 +9113,43 @@
     "f-132": {
       "foodId": "f-132",
       "name": "スルメイカ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 4,
       "indexStatus": "ok",
       "coverage": "evidence_found",
-      "lastArticleCheckedAt": "2026-12-23T07:23:37+00:00",
+      "lastArticleCheckedAt": "2026-12-24T07:31:32+00:00",
       "lastArticleResult": "source_text_found",
-      "lastEvidenceFoundAt": "2026-12-23T07:23:37+00:00"
+      "lastEvidenceFoundAt": "2026-12-24T07:31:32+00:00"
     },
     "f-133": {
       "foodId": "f-133",
       "name": "ヤリイカ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9140,19 +9158,19 @@
     "f-134": {
       "foodId": "f-134",
       "name": "アオリイカ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9161,19 +9179,19 @@
     "f-135": {
       "foodId": "f-135",
       "name": "タコ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9182,19 +9200,19 @@
     "f-136": {
       "foodId": "f-136",
       "name": "ウニ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9203,19 +9221,19 @@
     "f-137": {
       "foodId": "f-137",
       "name": "イクラ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9224,19 +9242,19 @@
     "f-138": {
       "foodId": "f-138",
       "name": "シイラ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9245,19 +9263,19 @@
     "f-139": {
       "foodId": "f-139",
       "name": "メカジキ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9266,19 +9284,19 @@
     "f-140": {
       "foodId": "f-140",
       "name": "銀だら",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9287,19 +9305,19 @@
     "f-141": {
       "foodId": "f-141",
       "name": "エビ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9308,19 +9326,19 @@
     "f-142": {
       "foodId": "f-142",
       "name": "サザエ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9329,19 +9347,19 @@
     "f-143": {
       "foodId": "f-143",
       "name": "アワビ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9350,19 +9368,19 @@
     "f-144": {
       "foodId": "f-144",
       "name": "ハマチ",
-      "lastAttemptAt": "2026-12-23T07:23:32+00:00",
+      "lastAttemptAt": "2026-12-24T07:31:24+00:00",
       "sourceIds": [
         "iwate-fisheries",
         "hokkaido-fisheries",
         "fra-resources",
         "jafic-forecasts"
       ],
-      "lastIndexCheckedAt": "2026-12-23T07:23:32+00:00",
+      "lastIndexCheckedAt": "2026-12-24T07:31:24+00:00",
       "checkedSourceIds": [
-        "iwate-fisheries",
-        "fra-resources",
         "hokkaido-fisheries",
-        "jafic-forecasts"
+        "fra-resources",
+        "jafic-forecasts",
+        "iwate-fisheries"
       ],
       "candidateCount": 0,
       "indexStatus": "ok",
@@ -9370,17 +9388,16 @@
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-23T07:23:39+00:00",
+    "checkedAt": "2026-12-24T07:31:33+00:00",
     "registeredFoods": 144,
     "checkedIndexes": 17,
     "totalIndexes": 17,
     "articleAttempts": 8,
     "articleOutcomes": {
-      "source_text_found": 5,
-      "current_publication_date_unconfirmed": 2,
-      "forecast_period_or_overview_missing": 1
+      "source_text_found": 7,
+      "current_publication_date_unconfirmed": 1
     },
-    "sourceItems": 5,
+    "sourceItems": 9,
     "errors": []
   }
 }
