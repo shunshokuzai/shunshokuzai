@@ -2,10 +2,10 @@
   "version": 1,
   "sources": {
     "ncc": {
-      "checkedAt": "2026-12-23T07:23:43+00:00",
-      "lastAttemptAt": "2026-12-23T07:23:43+00:00",
+      "checkedAt": "2026-12-25T07:45:58+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:58+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "htb": {
       "checkedAt": "2026-12-24T07:31:38+00:00",
@@ -32,16 +32,16 @@
       "candidates": 0
     },
     "sakuranbo": {
-      "checkedAt": "2026-12-22T07:39:25+00:00",
-      "lastAttemptAt": "2026-12-22T07:39:25+00:00",
+      "checkedAt": "2026-12-25T07:45:51+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:51+00:00",
       "status": "ok",
       "candidates": 0
     },
     "fnn": {
-      "checkedAt": "2026-12-23T07:23:40+00:00",
-      "lastAttemptAt": "2026-12-23T07:23:40+00:00",
+      "checkedAt": "2026-12-25T07:45:55+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:55+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "itv": {
       "checkedAt": "2026-12-24T07:31:40+00:00",
@@ -50,8 +50,8 @@
       "candidates": 0
     },
     "tys": {
-      "checkedAt": "2026-12-22T07:39:28+00:00",
-      "lastAttemptAt": "2026-12-22T07:39:28+00:00",
+      "checkedAt": "2026-12-25T07:45:54+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:54+00:00",
       "status": "ok",
       "candidates": 0
     },
@@ -62,10 +62,10 @@
       "candidates": 0
     },
     "kutv": {
-      "checkedAt": "2026-12-22T07:39:25+00:00",
-      "lastAttemptAt": "2026-12-22T07:39:25+00:00",
+      "checkedAt": "2026-12-25T07:45:53+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:53+00:00",
       "status": "ok",
-      "candidates": 1
+      "candidates": 0
     },
     "uty": {
       "checkedAt": "2026-12-23T07:23:43+00:00",
@@ -134,17 +134,17 @@
       "url": "https://www.fnn.jp/articles/-/1147542",
       "title": "11月なのに半袖 都心など季節外れの「夏日」も週末は“立冬寒波” 北日本は“冬の嵐” 長雨でシャインマスカット生育遅れも「甘い」",
       "publisher": "FNNプライムオンライン（各局の取材）",
-      "lastAttemptAt": "2026-12-24T07:31:52+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:59+00:00",
       "reviewedFingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
       "publishedAt": "2026-11-06",
       "fingerprint": "e03d7879ee149ebbbc09f3ae2b614974c60360b579d85de3c48343bd8037e31d",
-      "lastCheckedAt": "2026-12-24T07:31:52+00:00",
+      "lastCheckedAt": "2026-12-25T07:45:59+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-065",
         "f-071"
       ],
-      "retryAfter": "2026-12-25",
+      "retryAfter": "2026-12-26",
       "error": "HTTPError"
     },
     "news-fd2223cbe1cf829e": {
@@ -152,16 +152,16 @@
       "url": "https://www.htb.co.jp/news/archives_40407.html",
       "title": "なぜ?記録的不漁のサンマが根室港へ押し寄せ...釣り人「2時間半で150匹」 水温変化が原因か",
       "publisher": "HTB北海道ニュース",
-      "lastAttemptAt": "2026-12-23T07:23:46+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:58+00:00",
       "reviewedFingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
       "publishedAt": "2026-11-10",
       "fingerprint": "6e2e1b5c5ad2559d84b477ec3f1786d8cc8c02fdc708ec569c5855cab7bc0793",
-      "lastCheckedAt": "2026-12-23T07:23:46+00:00",
+      "lastCheckedAt": "2026-12-25T07:45:59+00:00",
       "status": "unavailable",
       "foodIds": [
         "f-094"
       ],
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2026-12-26",
       "error": "HTTPError"
     },
     "news-7ccfbb26e06eaa45": {
@@ -200,11 +200,11 @@
       "url": "https://www.sakuranbo.co.jp/news/2026/10/19/2026101900000007.html",
       "title": "秋の味覚ラ・フランス　約1800トンの出荷見込む　山形",
       "publisher": "さくらんぼテレビ",
-      "lastAttemptAt": "2026-12-23T07:23:46+00:00",
-      "lastCheckedAt": "2026-12-23T07:23:47+00:00",
+      "lastAttemptAt": "2026-12-25T07:45:59+00:00",
+      "lastCheckedAt": "2026-12-25T07:45:59+00:00",
       "status": "unavailable",
       "error": "HTTPError",
-      "retryAfter": "2026-12-24"
+      "retryAfter": "2026-12-26"
     },
     "news-c5d9313e84f2199c": {
       "id": "news-c5d9313e84f2199c",
@@ -758,10 +758,12 @@
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-24T07:31:52+00:00",
-    "articleAttempts": 6,
-    "sourceItems": 4,
+    "checkedAt": "2026-12-25T07:45:59+00:00",
+    "articleAttempts": 3,
+    "sourceItems": 0,
     "errors": [
+      "htb: HTTPError",
+      "sakuranbo: HTTPError",
       "fnn: HTTPError"
     ]
   }
